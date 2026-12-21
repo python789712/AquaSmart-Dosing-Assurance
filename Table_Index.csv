@@ -1,0 +1,27 @@
+table,section,caption,path
+B1,"4.3, 5.4",Corpus composition by provenance class.,supplement/B1.csv
+B2,"4.3, 5.4",Corpus composition by topic.,supplement/B2.csv
+B3,"4.3, 5.4",Query strata. Template questions were generated from corpus entities and values; operator-style questions were written by hand.,supplement/B3.csv
+B4,"4.3, 5.4","Conditions for the response comparison. For each query, the prompt template and operating state are held fixed. P5 validates the P4 draft.",supplement/B4.csv
+B5,"4.3, 5.4",Generation and judging configuration.,supplement/B5.csv
+B6,"4.3, 5.4",Scoring definitions and the layer that decides each quantity.,supplement/B6.csv
+B7,"4.3, 5.4","Retrieval and validation results. Grounded statements, untraced statements, channel errors and answerability use 129 queries. Fact coverage uses 77 nonempty lists among 78 marked complete. Usability uses 135 responses per condition.",supplement/B7.csv
+B8,"4.3, 5.4","Mean fact coverage by query stratum, on all questions that carry a fact list (complete or partial).",supplement/B8.csv
+B9,"4.3, 5.4","The 30 process-pathway questions, which are the main observation window for the topology channel (n = 30 per condition).",supplement/B9.csv
+B10,"4.3, 5.4","The 18 unanswerable questions, where the correct behavior is to decline (n = 18 per condition).",supplement/B10.csv
+B11,"4.3, 5.4","Effect of the numerical-provenance validator, comparing P4 (before) with P5 (after).",supplement/B11.csv
+B12,"4.3, 5.4",Documents in the reconstructed corpus.,supplement/B12.csv
+B13,"4.3, 5.4",Audit completeness: cells scored by each rater out of 54.,supplement/B13.csv
+B14,"4.3, 5.4",Values used by each rater (value: count).,supplement/B14.csv
+B15,"4.3, 5.4","Agreement between the two raters, on the rows both scored. Kappa is quadratic-weighted for the ordinal quantities; PABAK is the prevalence-adjusted, bias-adjusted kappa.",supplement/B15.csv
+B16,"4.3, 5.4","Human consensus against the judge, on the rows both raters scored, except the refusal row, which covers the six unanswerable questions.",supplement/B16.csv
+B17,"4.3, 5.4",English summaries of the available rater comments. Original free-text notes are excluded.,supplement/B17.csv
+B18,5.5,Sentence and clause omission applied to the same 900 stored responses as the release benchmark.,supplement/B18.csv
+B19,5.5,"Blinded binary audit of the recovered control text. Q1-Q5 count defects, so a low count is favourable; Q6 counts directly usable text, so a high count is favourable.",supplement/B19.csv
+B20,5.5,Policy comparison on 300 control responses and 120 fault cases that passed prechecks. A case counts once if at least one repeat contained an unauthorized value.,supplement/B20.csv
+B21,5.5,"Field ablation of the typed authorization tuple, one field removed at a time on the same 900 frozen gated generations. Fault cases are the 120 constructed cases that reach the generator.",supplement/B21.csv
+B22,"4.3, 5.4","Human verification of the pre-annotated retrieval labels, on a stratified sample of 300 pairs. Kappa is quadratic-weighted for the two three-level comparisons.",supplement/B22.csv
+B23,"4.3, 5.4","Retrieval metrics for 135 queries. Each query has one judged pool formed from the union of the top ten passages from P1–P4 (3,038 pairs in total). Grades 1 and 2 count as relevant. Recall uses all relevant passages in that pool. Ideal DCG uses its ten highest grades. The ten queries with no relevant passage receive zero recall and nDCG in every condition.",supplement/B23.csv
+B24,"4.3, 5.4","Paired differences over 135 queries with percentile intervals from 2,000 paired bootstrap samples. The first condition minus the second defines the sign. Recall and nDCG use the pools defined in B23.",supplement/B24.csv
+B25,"4.3, 5.2","Area under the risk–coverage curve from 2% to 100% coverage, divided by the width of that interval and the ungated MAE for each channel (8,811 records). Lower values indicate smaller errors. Tree dispersion is the standard deviation of predictions across trees evaluated on the original input scale. Distance measures use standardized features.",supplement/B25.csv
+B26,"4.3, 5.2","Exploratory operating points for the 8,811 hold-out records. For each selector and channel the threshold is the 90th percentile of its scores on the last 7,048 training records. The forest uses raw features in both periods. Coverage is a fraction. The training subset was also used for fitting.",supplement/B26.csv
