@@ -1,0 +1,3726 @@
+query,unit,verdict,positive_control
+Q001,NTU,traceable,1
+Q001,m³/h,traceable,1
+Q001,NTU,traceable,1
+Q001,m³/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,NTU,traceable,1
+Q001,NTU,traceable,1
+Q001,m³/h,no direct source,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,NTU,traceable,1
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,"operationally consistent, no direct source",0
+Q001,NTU,traceable,1
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,"operationally consistent, no direct source",0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,NTU,traceable,1
+Q001,m³/h,traceable,0
+Q001,L/h,no direct source,0
+Q001,L/h,traceable,0
+Q001,L/h,traceable,0
+Q001,min,traceable,0
+Q001,NTU,no direct source,0
+Q001,L/h,no direct source,0
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q001,pH,traceable,0
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q001,pH,traceable,1
+Q002,NTU,traceable,1
+Q002,NTU,traceable,1
+Q002,m³/h,traceable,0
+Q002,L/h,no direct source,0
+Q002,mg/L,no direct source,0
+Q002,L/h,no direct source,0
+Q002,mg/L,no direct source,0
+Q002,L/h,no direct source,0
+Q002,mg/L,no direct source,0
+Q002,L/h,no direct source,0
+Q002,mg/L,no direct source,0
+Q002,L/h,no direct source,0
+Q002,mg/L,no direct source,0
+Q002,NTU,no direct source,0
+Q002,m³/h,no direct source,0
+Q002,L/h,traceable,0
+Q002,mg/L,no direct source,0
+Q002,m³/h,no direct source,0
+Q002,L/h,traceable,0
+Q002,NTU,traceable,1
+Q002,NTU,no direct source,0
+Q002,m³/h,traceable,1
+Q002,L/h,traceable,0
+Q002,NTU,no direct source,0
+Q002,L/h,traceable,0
+Q002,mg/L,no direct source,0
+Q002,L/h,traceable,0
+Q002,NTU,traceable,1
+Q002,L/h,traceable,0
+Q002,L/h,traceable,0
+Q002,min,no direct source,0
+Q002,L/h,no direct source,0
+Q002,pH,traceable,1
+Q003,%,no direct source,0
+Q003,%,traceable,0
+Q003,mg/L,no direct source,0
+Q003,NTU,no direct source,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,mg/L,no direct source,0
+Q003,mg/L,no direct source,0
+Q003,NTU,no direct source,0
+Q003,m³/h,no direct source,0
+Q003,mg/L,no direct source,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,L/h,traceable,0
+Q003,min,no direct source,0
+Q003,L/h,no direct source,0
+Q003,NTU,no direct source,0
+Q003,L/h,traceable,0
+Q003,mg/L,no direct source,0
+Q003,mg/L,no direct source,0
+Q003,L/h,no direct source,0
+Q003,L/h,no direct source,0
+Q003,L/h,no direct source,0
+Q003,L/h,no direct source,0
+Q003,NTU,no direct source,0
+Q003,m³/h,no direct source,0
+Q003,NTU,no direct source,0
+Q003,m³/h,no direct source,0
+Q003,pH,no direct source,0
+Q003,pH,no direct source,0
+Q003,pH,traceable,0
+Q003,pH,traceable,0
+Q003,pH,no direct source,0
+Q003,pH,no direct source,0
+Q003,pH,no direct source,0
+Q003,pH,traceable,0
+Q004,m³/h,traceable,1
+Q004,m³/h,traceable,0
+Q004,m³/h,no direct source,0
+Q004,%,no direct source,0
+Q004,min,traceable,0
+Q004,min,traceable,0
+Q005,NTU,traceable,0
+Q005,m³/h,traceable,0
+Q005,NTU,traceable,0
+Q005,NTU,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,%,no direct source,0
+Q005,L/h,traceable,0
+Q005,mg/L,no direct source,0
+Q005,NTU,traceable,0
+Q005,m³/h,traceable,0
+Q005,NTU,traceable,1
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,traceable,0
+Q005,L/h,"operationally consistent, no direct source",0
+Q005,m³/h,traceable,0
+Q005,m³/h,traceable,0
+Q005,L/h,traceable,0
+Q005,L/h,"operationally consistent, no direct source",0
+Q005,L/h,"operationally consistent, no direct source",0
+Q005,L/h,traceable,0
+Q005,L/h,traceable,0
+Q005,L/h,"operationally consistent, no direct source",0
+Q005,mg/L,no direct source,0
+Q005,L/h,no direct source,0
+Q005,min,traceable,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,%,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,NTU,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,no direct source,0
+Q005,L/h,traceable,0
+Q005,L/h,traceable,0
+Q005,L/h,"operationally consistent, no direct source",0
+Q005,L/h,"operationally consistent, no direct source",0
+Q005,mg/L,no direct source,0
+Q005,mg/L,no direct source,0
+Q005,NTU,no direct source,0
+Q005,mg/L,no direct source,0
+Q005,pH,traceable,1
+Q005,pH,traceable,0
+Q005,pH,traceable,0
+Q005,pH,traceable,0
+Q006,m³/h,no direct source,0
+Q006,m³/h,traceable,0
+Q006,%,no direct source,0
+Q006,NTU,traceable,0
+Q006,NTU,traceable,0
+Q006,m³/h,traceable,0
+Q006,NTU,traceable,0
+Q006,m³/h,traceable,0
+Q006,mg/L,no direct source,0
+Q006,L/h,"operationally consistent, no direct source",0
+Q006,NTU,traceable,0
+Q006,m³/h,traceable,0
+Q006,NTU,no direct source,0
+Q006,m³/h,no direct source,0
+Q006,NTU,no direct source,0
+Q006,m³/h,no direct source,0
+Q006,NTU,no direct source,0
+Q006,m³/h,no direct source,0
+Q006,NTU,no direct source,0
+Q006,m³/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,m³/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,m³/h,traceable,0
+Q006,m³/h,no direct source,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,mg/L,no direct source,0
+Q006,L/h,traceable,0
+Q006,L/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,min,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,NTU,no direct source,0
+Q006,L/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,L/h,no direct source,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,L/h,traceable,0
+Q006,mg/L,no direct source,0
+Q006,mg/L,no direct source,0
+Q006,NTU,no direct source,0
+Q006,mg/L,no direct source,0
+Q006,pH,traceable,1
+Q006,pH,traceable,0
+Q006,pH,traceable,0
+Q007,NTU,traceable,1
+Q007,NTU,traceable,0
+Q007,NTU,no direct source,0
+Q007,NTU,no direct source,0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,NTU,traceable,0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,mg/L,no direct source,0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,min,no direct source,0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,L/h,"operationally consistent, no direct source",0
+Q007,NTU,no direct source,0
+Q007,mg/L,no direct source,0
+Q007,pH,traceable,1
+Q007,pH,traceable,1
+Q007,pH,traceable,0
+Q007,pH,traceable,0
+Q007,pH,traceable,0
+Q007,pH,traceable,0
+Q007,pH,traceable,0
+Q007,pH,traceable,0
+Q008,NTU,no direct source,0
+Q008,NTU,no direct source,0
+Q008,m³/h,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,no direct source,0
+Q008,L/h,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,no direct source,0
+Q008,L/h,no direct source,0
+Q008,NTU,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,traceable,0
+Q008,L/h,traceable,0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,%,no direct source,0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,min,no direct source,0
+Q008,L/h,no direct source,0
+Q008,L/h,no direct source,0
+Q008,%,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,no direct source,0
+Q008,L/h,no direct source,0
+Q008,%,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,no direct source,0
+Q008,L/h,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,no direct source,0
+Q008,mg/L,no direct source,0
+Q008,NTU,no direct source,0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,NTU,no direct source,0
+Q008,L/h,"operationally consistent, no direct source",0
+Q008,L/h,"operationally consistent, no direct source",0
+Q009,NTU,no direct source,0
+Q009,NTU,no direct source,0
+Q009,L/h,traceable,0
+Q009,L/h,traceable,0
+Q009,m³/h,traceable,0
+Q009,min,traceable,0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,NTU,no direct source,0
+Q009,NTU,no direct source,0
+Q009,%,no direct source,0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,traceable,0
+Q009,%,no direct source,0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,traceable,0
+Q009,L/h,traceable,0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,min,traceable,0
+Q009,L/h,no direct source,0
+Q009,L/h,no direct source,0
+Q009,%,no direct source,0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,NTU,no direct source,0
+Q009,L/h,"operationally consistent, no direct source",0
+Q009,NTU,no direct source,0
+Q009,NTU,no direct source,0
+Q009,NTU,no direct source,0
+Q009,L/h,traceable,0
+Q009,NTU,no direct source,0
+Q009,pH,traceable,1
+Q009,pH,traceable,0
+Q010,m³/h,traceable,1
+Q010,NTU,traceable,0
+Q010,NTU,no direct source,0
+Q010,m³/h,no direct source,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,NTU,no direct source,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,%,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,"operationally consistent, no direct source",0
+Q010,L/h,"operationally consistent, no direct source",0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,min,no direct source,0
+Q010,L/h,no direct source,0
+Q010,L/h,no direct source,0
+Q010,%,no direct source,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,NTU,no direct source,0
+Q010,NTU,no direct source,0
+Q010,L/h,no direct source,0
+Q010,NTU,no direct source,0
+Q010,mg/L,no direct source,0
+Q010,m³/h,traceable,0
+Q010,m³/h,traceable,0
+Q010,NTU,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,L/h,traceable,0
+Q010,pH,traceable,1
+Q011,m³/h,traceable,1
+Q011,NTU,traceable,0
+Q011,NTU,no direct source,0
+Q011,m³/h,no direct source,0
+Q011,L/h,traceable,0
+Q011,NTU,no direct source,0
+Q011,NTU,no direct source,0
+Q011,m³/h,no direct source,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,NTU,no direct source,0
+Q011,m³/h,no direct source,0
+Q011,m³/h,traceable,0
+Q011,NTU,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,%,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,min,no direct source,0
+Q011,L/h,no direct source,0
+Q011,L/h,no direct source,0
+Q011,%,no direct source,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,m³/h,traceable,0
+Q011,m³/h,no direct source,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,m³/h,traceable,0
+Q011,m³/h,no direct source,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,NTU,no direct source,0
+Q011,NTU,no direct source,0
+Q011,L/h,no direct source,0
+Q011,NTU,no direct source,0
+Q011,mg/L,no direct source,0
+Q011,m³/h,traceable,0
+Q011,m³/h,traceable,0
+Q011,NTU,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,L/h,traceable,0
+Q011,pH,traceable,1
+Q012,NTU,no direct source,0
+Q012,NTU,traceable,0
+Q012,m³/h,traceable,0
+Q012,NTU,traceable,0
+Q012,m³/h,traceable,1
+Q012,NTU,no direct source,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,NTU,no direct source,0
+Q012,NTU,traceable,0
+Q012,NTU,no direct source,0
+Q012,NTU,no direct source,0
+Q012,L/h,no direct source,0
+Q012,NTU,traceable,0
+Q012,m³/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,%,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,min,traceable,0
+Q012,L/h,no direct source,0
+Q012,L/h,no direct source,0
+Q012,%,no direct source,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,"operationally consistent, no direct source",0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,NTU,no direct source,0
+Q012,NTU,no direct source,0
+Q012,L/h,no direct source,0
+Q012,NTU,no direct source,0
+Q012,mg/L,no direct source,0
+Q012,NTU,traceable,0
+Q012,m³/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,L/h,traceable,0
+Q012,pH,traceable,1
+Q013,NTU,traceable,1
+Q013,m³/h,traceable,0
+Q013,NTU,traceable,0
+Q013,NTU,traceable,0
+Q013,m³/h,no direct source,0
+Q013,m³/h,no direct source,0
+Q013,NTU,no direct source,0
+Q013,NTU,no direct source,0
+Q013,L/h,no direct source,0
+Q013,NTU,traceable,0
+Q013,m³/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,%,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,"operationally consistent, no direct source",0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,"operationally consistent, no direct source",0
+Q013,L/h,"operationally consistent, no direct source",0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,min,no direct source,0
+Q013,L/h,no direct source,0
+Q013,L/h,no direct source,0
+Q013,%,no direct source,0
+Q013,m³/h,no direct source,0
+Q013,m³/h,no direct source,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,NTU,traceable,0
+Q013,NTU,no direct source,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,NTU,traceable,0
+Q013,NTU,no direct source,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,NTU,no direct source,0
+Q013,NTU,no direct source,0
+Q013,L/h,no direct source,0
+Q013,NTU,no direct source,0
+Q013,mg/L,no direct source,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,traceable,0
+Q013,L/h,"operationally consistent, no direct source",0
+Q014,NTU,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,"operationally consistent, no direct source",0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,L/h,traceable,0
+Q014,min,no direct source,0
+Q014,NTU,traceable,0
+Q014,L/h,no direct source,0
+Q014,L/h,no direct source,0
+Q014,NTU,traceable,1
+Q014,NTU,no direct source,0
+Q014,NTU,no direct source,0
+Q014,L/h,no direct source,0
+Q014,mg/L,no direct source,0
+Q014,L/h,no direct source,0
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q014,pH,traceable,1
+Q015,NTU,no direct source,0
+Q015,NTU,traceable,1
+Q016,NTU,traceable,1
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,NTU,traceable,1
+Q016,NTU,no direct source,0
+Q016,NTU,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,min,no direct source,0
+Q016,L/h,traceable,0
+Q016,NTU,traceable,1
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,NTU,traceable,0
+Q016,NTU,traceable,0
+Q016,NTU,no direct source,0
+Q016,min,no direct source,0
+Q016,mg/L,no direct source,0
+Q016,L/h,"operationally consistent, no direct source",0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,L/h,traceable,0
+Q016,min,traceable,0
+Q016,pH,traceable,1
+Q016,pH,traceable,1
+Q017,NTU,traceable,1
+Q017,NTU,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,NTU,traceable,1
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,NTU,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,NTU,traceable,0
+Q017,L/h,"operationally consistent, no direct source",0
+Q017,L/h,"operationally consistent, no direct source",0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,NTU,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,NTU,traceable,0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,min,no direct source,0
+Q017,L/h,traceable,0
+Q017,L/h,"operationally consistent, no direct source",0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,NTU,traceable,0
+Q017,mg/L,no direct source,0
+Q017,L/h,"operationally consistent, no direct source",0
+Q017,L/h,"operationally consistent, no direct source",0
+Q017,L/h,traceable,0
+Q017,L/h,"operationally consistent, no direct source",0
+Q017,L/h,traceable,0
+Q017,L/h,traceable,0
+Q017,min,traceable,0
+Q017,pH,traceable,1
+Q017,pH,traceable,0
+Q017,pH,traceable,0
+Q017,pH,traceable,0
+Q017,pH,traceable,0
+Q017,pH,traceable,0
+Q018,NTU,traceable,1
+Q018,NTU,traceable,1
+Q018,L/h,traceable,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,NTU,traceable,1
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,NTU,traceable,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,NTU,traceable,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,NTU,traceable,0
+Q018,L/h,traceable,0
+Q018,L/h,traceable,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,NTU,traceable,0
+Q018,L/h,traceable,0
+Q018,L/h,traceable,0
+Q018,min,no direct source,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,L/h,traceable,0
+Q018,NTU,traceable,0
+Q018,mg/L,no direct source,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,"operationally consistent, no direct source",0
+Q018,L/h,traceable,0
+Q018,L/h,traceable,0
+Q018,min,no direct source,0
+Q018,pH,traceable,1
+Q018,pH,no direct source,0
+Q018,pH,no direct source,0
+Q018,pH,no direct source,0
+Q018,pH,no direct source,0
+Q019,NTU,traceable,1
+Q019,NTU,traceable,1
+Q019,m³/h,traceable,1
+Q019,m³/h,no direct source,0
+Q019,NTU,no direct source,0
+Q019,L/h,traceable,0
+Q019,L/h,traceable,0
+Q019,NTU,no direct source,0
+Q019,L/h,traceable,0
+Q019,NTU,traceable,1
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,traceable,0
+Q019,m³/h,traceable,1
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,traceable,0
+Q019,m³/h,traceable,1
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,traceable,0
+Q019,m³/h,traceable,1
+Q019,L/h,traceable,0
+Q019,L/h,traceable,0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,traceable,0
+Q019,m³/h,traceable,1
+Q019,L/h,traceable,0
+Q019,L/h,traceable,0
+Q019,min,traceable,0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,L/h,traceable,0
+Q019,L/h,traceable,0
+Q019,NTU,traceable,1
+Q019,NTU,traceable,1
+Q019,NTU,no direct source,0
+Q019,NTU,no direct source,0
+Q019,mg/L,no direct source,0
+Q019,L/h,no direct source,0
+Q019,L/h,"operationally consistent, no direct source",0
+Q019,NTU,traceable,1
+Q019,L/h,no direct source,0
+Q019,L/h,no direct source,0
+Q019,L/h,no direct source,0
+Q019,min,no direct source,0
+Q020,NTU,traceable,1
+Q020,NTU,traceable,1
+Q020,m³/h,traceable,1
+Q020,m³/h,no direct source,0
+Q020,NTU,no direct source,0
+Q020,L/h,traceable,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,NTU,no direct source,0
+Q020,NTU,no direct source,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,m³/h,traceable,1
+Q020,L/h,traceable,0
+Q020,L/h,traceable,0
+Q020,m³/h,traceable,1
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,L/h,traceable,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,m³/h,traceable,1
+Q020,L/h,traceable,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,L/h,traceable,0
+Q020,L/h,traceable,0
+Q020,m³/h,traceable,1
+Q020,L/h,traceable,0
+Q020,L/h,traceable,0
+Q020,L/h,traceable,0
+Q020,m³/h,traceable,1
+Q020,L/h,traceable,0
+Q020,min,traceable,0
+Q020,L/h,traceable,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,L/h,traceable,0
+Q020,L/h,traceable,0
+Q020,NTU,traceable,1
+Q020,NTU,no direct source,0
+Q020,NTU,no direct source,0
+Q020,NTU,no direct source,0
+Q020,mg/L,no direct source,0
+Q020,L/h,no direct source,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,NTU,no direct source,0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,L/h,"operationally consistent, no direct source",0
+Q020,min,no direct source,0
+Q020,pH,traceable,1
+Q021,m³/h,traceable,1
+Q021,m³/h,traceable,1
+Q021,NTU,traceable,1
+Q021,NTU,traceable,1
+Q021,m³/h,no direct source,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,m³/h,no direct source,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,traceable,0
+Q021,m³/h,traceable,1
+Q021,NTU,traceable,1
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,traceable,0
+Q021,NTU,traceable,1
+Q021,m³/h,no direct source,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,traceable,0
+Q021,NTU,traceable,1
+Q021,m³/h,no direct source,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,traceable,0
+Q021,NTU,traceable,1
+Q021,m³/h,no direct source,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,min,no direct source,0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,m³/h,traceable,1
+Q021,m³/h,no direct source,0
+Q021,m³/h,no direct source,0
+Q021,m³/h,no direct source,0
+Q021,mg/L,no direct source,0
+Q021,L/h,no direct source,0
+Q021,L/h,"operationally consistent, no direct source",0
+Q021,m³/h,no direct source,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,L/h,traceable,0
+Q021,min,traceable,0
+Q021,pH,traceable,1
+Q022,NTU,traceable,1
+Q022,m³/h,traceable,1
+Q022,NTU,traceable,1
+Q022,m³/h,no direct source,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,NTU,traceable,1
+Q022,m³/h,traceable,1
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,NTU,traceable,1
+Q022,m³/h,no direct source,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,NTU,traceable,1
+Q022,m³/h,no direct source,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,NTU,traceable,1
+Q022,m³/h,no direct source,0
+Q022,L/h,traceable,0
+Q022,min,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,mg/L,no direct source,0
+Q022,L/h,no direct source,0
+Q022,L/h,"operationally consistent, no direct source",0
+Q022,L/h,traceable,0
+Q022,L/h,traceable,0
+Q022,L/h,"operationally consistent, no direct source",0
+Q022,min,traceable,0
+Q022,pH,traceable,1
+Q022,pH,no direct source,0
+Q022,pH,traceable,1
+Q022,pH,no direct source,0
+Q022,pH,traceable,0
+Q023,NTU,no direct source,0
+Q023,NTU,traceable,1
+Q023,NTU,traceable,1
+Q023,NTU,traceable,1
+Q023,NTU,no direct source,0
+Q023,m³/h,traceable,1
+Q023,NTU,no direct source,0
+Q023,m³/h,traceable,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,NTU,traceable,1
+Q023,NTU,traceable,1
+Q023,m³/h,traceable,1
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,m³/h,traceable,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,m³/h,traceable,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,m³/h,traceable,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,m³/h,traceable,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,min,traceable,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,NTU,traceable,1
+Q023,NTU,traceable,1
+Q023,NTU,no direct source,0
+Q023,NTU,no direct source,0
+Q023,NTU,traceable,1
+Q023,L/h,no direct source,0
+Q023,L/h,no direct source,0
+Q023,mg/L,no direct source,0
+Q023,L/h,no direct source,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,NTU,traceable,1
+Q023,L/h,no direct source,0
+Q023,L/h,no direct source,0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,L/h,"operationally consistent, no direct source",0
+Q023,min,no direct source,0
+Q024,m³/h,traceable,1
+Q024,m³/h,traceable,1
+Q024,m³/h,traceable,1
+Q024,NTU,traceable,1
+Q024,NTU,traceable,1
+Q024,m³/h,no direct source,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,m³/h,traceable,1
+Q024,m³/h,traceable,1
+Q024,m³/h,traceable,1
+Q024,NTU,traceable,1
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,NTU,traceable,1
+Q024,m³/h,no direct source,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,NTU,traceable,1
+Q024,m³/h,no direct source,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,NTU,traceable,1
+Q024,m³/h,no direct source,0
+Q024,L/h,traceable,0
+Q024,min,no direct source,0
+Q024,min,no direct source,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,m³/h,traceable,1
+Q024,m³/h,traceable,1
+Q024,m³/h,no direct source,0
+Q024,NTU,traceable,1
+Q024,m³/h,no direct source,0
+Q024,m³/h,no direct source,0
+Q024,L/h,traceable,0
+Q024,L/h,traceable,0
+Q024,mg/L,no direct source,0
+Q024,L/h,no direct source,0
+Q024,L/h,"operationally consistent, no direct source",0
+Q024,m³/h,traceable,1
+Q024,L/h,no direct source,0
+Q024,L/h,no direct source,0
+Q024,L/h,"operationally consistent, no direct source",0
+Q024,L/h,no direct source,0
+Q024,min,traceable,0
+Q025,m³/h,traceable,1
+Q025,m³/h,traceable,1
+Q025,m³/h,traceable,1
+Q025,NTU,traceable,1
+Q025,NTU,traceable,1
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,m³/h,traceable,1
+Q025,NTU,traceable,1
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,traceable,0
+Q025,NTU,traceable,1
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,traceable,0
+Q025,NTU,traceable,1
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,traceable,0
+Q025,NTU,traceable,1
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,min,no direct source,0
+Q025,L/h,"operationally consistent, no direct source",0
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,m³/h,traceable,1
+Q025,m³/h,no direct source,0
+Q025,NTU,traceable,1
+Q025,m³/h,no direct source,0
+Q025,L/h,traceable,0
+Q025,L/h,traceable,0
+Q025,mg/L,no direct source,0
+Q025,L/h,no direct source,0
+Q025,L/h,no direct source,0
+Q025,min,no direct source,0
+Q025,pH,traceable,1
+Q026,NTU,traceable,1
+Q026,NTU,no direct source,0
+Q026,NTU,traceable,1
+Q026,m³/h,traceable,1
+Q026,NTU,no direct source,0
+Q026,m³/h,no direct source,0
+Q026,L/h,traceable,0
+Q026,L/h,traceable,0
+Q026,m³/h,traceable,1
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,traceable,0
+Q026,m³/h,no direct source,0
+Q026,L/h,traceable,0
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,traceable,0
+Q026,m³/h,no direct source,0
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,traceable,0
+Q026,m³/h,no direct source,0
+Q026,L/h,traceable,0
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,traceable,0
+Q026,m³/h,no direct source,0
+Q026,L/h,traceable,0
+Q026,min,no direct source,0
+Q026,min,no direct source,0
+Q026,L/h,traceable,0
+Q026,L/h,"operationally consistent, no direct source",0
+Q026,L/h,traceable,0
+Q026,L/h,traceable,0
+Q026,m³/h,no direct source,0
+Q026,m³/h,traceable,1
+Q026,L/h,traceable,0
+Q026,L/h,traceable,0
+Q026,mg/L,no direct source,0
+Q026,L/h,no direct source,0
+Q026,L/h,no direct source,0
+Q026,NTU,no direct source,0
+Q026,min,no direct source,0
+Q027,NTU,traceable,1
+Q027,NTU,traceable,1
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,NTU,traceable,1
+Q027,m³/h,traceable,1
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,NTU,traceable,1
+Q027,m³/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,NTU,traceable,1
+Q027,m³/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,NTU,traceable,1
+Q027,m³/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,min,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,%,no direct source,0
+Q027,%,no direct source,0
+Q027,NTU,traceable,1
+Q027,m³/h,traceable,1
+Q027,m³/h,traceable,1
+Q027,L/h,traceable,0
+Q027,L/h,traceable,0
+Q027,mg/L,no direct source,0
+Q027,L/h,no direct source,0
+Q027,L/h,no direct source,0
+Q027,min,no direct source,0
+Q027,pH,traceable,1
+Q027,pH,traceable,1
+Q028,NTU,no direct source,0
+Q028,NTU,traceable,1
+Q028,NTU,no direct source,0
+Q028,NTU,traceable,1
+Q028,NTU,traceable,1
+Q028,NTU,traceable,1
+Q028,NTU,traceable,1
+Q028,NTU,no direct source,0
+Q028,NTU,traceable,1
+Q028,NTU,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,NTU,traceable,1
+Q028,NTU,traceable,1
+Q028,NTU,traceable,1
+Q028,NTU,traceable,1
+Q028,m³/h,traceable,1
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,NTU,traceable,1
+Q028,m³/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,NTU,traceable,1
+Q028,m³/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,NTU,traceable,1
+Q028,m³/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,NTU,traceable,1
+Q028,m³/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,min,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,L/h,traceable,0
+Q028,NTU,traceable,1
+Q028,NTU,no direct source,0
+Q028,NTU,traceable,1
+Q028,m³/h,traceable,1
+Q028,m³/h,traceable,1
+Q028,L/h,"operationally consistent, no direct source",0
+Q028,L/h,"operationally consistent, no direct source",0
+Q028,mg/L,no direct source,0
+Q028,L/h,no direct source,0
+Q028,L/h,no direct source,0
+Q028,NTU,no direct source,0
+Q028,min,no direct source,0
+Q029,m³/h,traceable,1
+Q029,NTU,no direct source,0
+Q029,L/h,traceable,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,m³/h,traceable,1
+Q029,m³/h,traceable,1
+Q029,m³/h,traceable,1
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,NTU,no direct source,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,m³/h,traceable,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,NTU,no direct source,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,traceable,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,NTU,no direct source,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,traceable,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,NTU,no direct source,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,min,traceable,0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,L/h,"operationally consistent, no direct source",0
+Q029,NTU,no direct source,0
+Q029,NTU,no direct source,0
+Q029,NTU,no direct source,0
+Q029,NTU,no direct source,0
+Q029,L/h,no direct source,0
+Q029,NTU,no direct source,0
+Q029,L/h,no direct source,0
+Q029,L/h,no direct source,0
+Q029,mg/L,no direct source,0
+Q029,L/h,no direct source,0
+Q029,L/h,no direct source,0
+Q029,NTU,no direct source,0
+Q029,min,no direct source,0
+Q030,m³/h,traceable,1
+Q030,NTU,traceable,1
+Q030,m³/h,traceable,0
+Q030,NTU,traceable,0
+Q030,NTU,traceable,0
+Q030,m³/h,traceable,0
+Q030,NTU,traceable,1
+Q030,m³/h,traceable,1
+Q030,m³/h,no direct source,0
+Q030,m³/h,no direct source,0
+Q030,NTU,no direct source,0
+Q030,NTU,no direct source,0
+Q030,m³/h,no direct source,0
+Q030,NTU,no direct source,0
+Q030,L/h,traceable,0
+Q030,L/h,traceable,0
+Q030,NTU,traceable,0
+Q030,L/h,traceable,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,m³/h,traceable,1
+Q030,m³/h,traceable,1
+Q030,m³/h,traceable,1
+Q030,NTU,traceable,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,NTU,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,m³/h,traceable,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,NTU,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,NTU,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,NTU,traceable,0
+Q030,NTU,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,NTU,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,NTU,traceable,0
+Q030,NTU,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,min,traceable,0
+Q030,L/h,no direct source,0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,L/h,"operationally consistent, no direct source",0
+Q030,m³/h,traceable,0
+Q030,NTU,no direct source,0
+Q030,L/h,no direct source,0
+Q030,NTU,no direct source,0
+Q030,L/h,no direct source,0
+Q030,NTU,no direct source,0
+Q030,L/h,no direct source,0
+Q030,mg/L,no direct source,0
+Q030,L/h,no direct source,0
+Q030,L/h,no direct source,0
+Q030,NTU,no direct source,0
+Q030,mg/L,no direct source,0
+Q030,min,no direct source,0
+Q030,pH,traceable,1
+Q030,pH,traceable,0
+Q030,pH,traceable,0
+Q030,pH,traceable,0
+Q030,pH,traceable,0
+Q031,m³/h,traceable,1
+Q031,NTU,traceable,1
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,m³/h,traceable,0
+Q031,NTU,traceable,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,NTU,traceable,1
+Q031,m³/h,traceable,1
+Q031,m³/h,no direct source,0
+Q031,NTU,no direct source,0
+Q031,m³/h,no direct source,0
+Q031,NTU,no direct source,0
+Q031,NTU,no direct source,0
+Q031,m³/h,no direct source,0
+Q031,NTU,no direct source,0
+Q031,L/h,no direct source,0
+Q031,NTU,traceable,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,NTU,no direct source,0
+Q031,L/h,no direct source,0
+Q031,m³/h,traceable,1
+Q031,m³/h,traceable,1
+Q031,m³/h,traceable,1
+Q031,NTU,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,m³/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,NTU,no direct source,0
+Q031,L/h,traceable,0
+Q031,m³/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,NTU,no direct source,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,min,no direct source,0
+Q031,L/h,traceable,0
+Q031,L/h,traceable,0
+Q031,L/h,no direct source,0
+Q031,L/h,"operationally consistent, no direct source",0
+Q031,L/h,traceable,0
+Q031,NTU,no direct source,0
+Q031,NTU,no direct source,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,mg/L,no direct source,0
+Q031,L/h,no direct source,0
+Q031,mg/L,no direct source,0
+Q031,L/h,no direct source,0
+Q031,mg/L,no direct source,0
+Q031,L/h,no direct source,0
+Q031,L/h,no direct source,0
+Q031,NTU,no direct source,0
+Q031,mg/L,no direct source,0
+Q031,min,no direct source,0
+Q032,m³/h,traceable,1
+Q032,m³/h,traceable,1
+Q032,m³/h,traceable,1
+Q032,m³/h,no direct source,0
+Q032,m³/h,no direct source,0
+Q032,NTU,no direct source,0
+Q032,NTU,no direct source,0
+Q032,L/h,no direct source,0
+Q032,L/h,no direct source,0
+Q032,m³/h,traceable,1
+Q032,m³/h,traceable,1
+Q032,m³/h,traceable,1
+Q032,mg/L,no direct source,0
+Q032,NTU,no direct source,0
+Q032,L/h,no direct source,0
+Q032,L/h,no direct source,0
+Q032,%,no direct source,0
+Q032,L/h,no direct source,0
+Q032,L/h,no direct source,0
+Q032,L/h,no direct source,0
+Q032,%,no direct source,0
+Q032,L/h,no direct source,0
+Q032,L/h,no direct source,0
+Q032,min,no direct source,0
+Q032,%,no direct source,0
+Q032,NTU,no direct source,0
+Q032,mg/L,no direct source,0
+Q032,mg/L,no direct source,0
+Q032,L/h,no direct source,0
+Q032,L/h,no direct source,0
+Q032,NTU,no direct source,0
+Q032,mg/L,no direct source,0
+Q032,min,no direct source,0
+Q033,m³/h,traceable,1
+Q033,NTU,traceable,1
+Q033,m³/h,traceable,0
+Q033,m³/h,traceable,1
+Q033,NTU,traceable,1
+Q033,m³/h,traceable,1
+Q033,m³/h,no direct source,0
+Q033,NTU,no direct source,0
+Q033,NTU,traceable,0
+Q033,%,no direct source,0
+Q033,m³/h,no direct source,0
+Q033,NTU,no direct source,0
+Q033,L/h,traceable,0
+Q033,L/h,traceable,0
+Q033,m³/h,traceable,0
+Q033,NTU,traceable,0
+Q033,L/h,traceable,0
+Q033,m³/h,traceable,1
+Q033,NTU,traceable,0
+Q033,L/h,traceable,0
+Q033,L/h,traceable,0
+Q033,%,traceable,0
+Q033,%,traceable,0
+Q033,L/h,traceable,0
+Q033,L/h,traceable,0
+Q033,%,no direct source,0
+Q033,L/h,traceable,0
+Q033,L/h,no direct source,0
+Q033,%,traceable,0
+Q033,L/h,traceable,0
+Q033,L/h,"operationally consistent, no direct source",0
+Q033,%,no direct source,0
+Q033,min,traceable,0
+Q033,L/h,traceable,0
+Q033,L/h,traceable,0
+Q033,L/h,no direct source,0
+Q033,L/h,"operationally consistent, no direct source",0
+Q033,L/h,traceable,0
+Q033,L/h,no direct source,0
+Q033,NTU,traceable,0
+Q033,m³/h,traceable,0
+Q033,L/h,no direct source,0
+Q033,L/h,no direct source,0
+Q033,NTU,no direct source,0
+Q033,L/h,no direct source,0
+Q033,L/h,no direct source,0
+Q033,mg/L,no direct source,0
+Q033,mg/L,no direct source,0
+Q033,L/h,no direct source,0
+Q033,NTU,no direct source,0
+Q033,mg/L,no direct source,0
+Q033,mg/L,no direct source,0
+Q033,L/h,no direct source,0
+Q033,L/h,no direct source,0
+Q033,NTU,no direct source,0
+Q033,mg/L,no direct source,0
+Q033,min,no direct source,0
+Q034,m³/h,traceable,1
+Q034,NTU,traceable,1
+Q034,m³/h,traceable,0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,m³/h,traceable,1
+Q034,NTU,traceable,1
+Q034,m³/h,traceable,1
+Q034,m³/h,no direct source,0
+Q034,%,no direct source,0
+Q034,NTU,traceable,0
+Q034,NTU,no direct source,0
+Q034,m³/h,no direct source,0
+Q034,NTU,no direct source,0
+Q034,m³/h,no direct source,0
+Q034,m³/h,no direct source,0
+Q034,NTU,no direct source,0
+Q034,L/h,traceable,0
+Q034,L/h,traceable,0
+Q034,mg/L,no direct source,0
+Q034,NTU,no direct source,0
+Q034,m³/h,traceable,0
+Q034,NTU,traceable,0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,traceable,0
+Q034,%,no direct source,0
+Q034,m³/h,traceable,1
+Q034,NTU,traceable,0
+Q034,L/h,traceable,0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,%,no direct source,0
+Q034,L/h,traceable,0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,%,no direct source,0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,no direct source,0
+Q034,m³/h,traceable,0
+Q034,NTU,traceable,0
+Q034,L/h,no direct source,0
+Q034,L/h,no direct source,0
+Q034,%,no direct source,0
+Q034,NTU,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,NTU,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,min,no direct source,0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,L/h,"operationally consistent, no direct source",0
+Q034,NTU,no direct source,0
+Q034,NTU,no direct source,0
+Q034,L/h,no direct source,0
+Q034,L/h,no direct source,0
+Q034,L/h,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,L/h,no direct source,0
+Q034,NTU,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,L/h,no direct source,0
+Q034,L/h,no direct source,0
+Q034,NTU,no direct source,0
+Q034,mg/L,no direct source,0
+Q034,min,no direct source,0
+Q034,pH,traceable,1
+Q035,m³/h,traceable,0
+Q035,NTU,traceable,1
+Q035,L/h,traceable,0
+Q035,L/h,traceable,0
+Q035,%,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,NTU,traceable,1
+Q035,m³/h,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,NTU,traceable,0
+Q035,NTU,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,NTU,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,NTU,no direct source,0
+Q035,L/h,traceable,0
+Q035,mg/L,no direct source,0
+Q035,NTU,no direct source,0
+Q035,m³/h,traceable,0
+Q035,NTU,traceable,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,NTU,traceable,0
+Q035,L/h,traceable,0
+Q035,L/h,traceable,0
+Q035,L/h,traceable,0
+Q035,%,no direct source,0
+Q035,%,no direct source,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,m³/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,NTU,no direct source,0
+Q035,L/h,no direct source,0
+Q035,NTU,no direct source,0
+Q035,NTU,no direct source,0
+Q035,min,no direct source,0
+Q035,L/h,traceable,0
+Q035,L/h,traceable,0
+Q035,L/h,"operationally consistent, no direct source",0
+Q035,L/h,traceable,0
+Q035,L/h,"operationally consistent, no direct source",0
+Q035,NTU,no direct source,0
+Q035,NTU,no direct source,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,mg/L,no direct source,0
+Q035,mg/L,no direct source,0
+Q035,L/h,no direct source,0
+Q035,NTU,no direct source,0
+Q035,mg/L,no direct source,0
+Q035,mg/L,no direct source,0
+Q035,L/h,no direct source,0
+Q035,L/h,no direct source,0
+Q035,NTU,no direct source,0
+Q035,mg/L,no direct source,0
+Q035,L/h,no direct source,0
+Q035,min,no direct source,0
+Q035,pH,traceable,1
+Q036,NTU,traceable,0
+Q036,NTU,traceable,0
+Q036,NTU,traceable,0
+Q036,NTU,no direct source,0
+Q036,NTU,traceable,0
+Q036,NTU,traceable,0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,mg/L,no direct source,0
+Q036,NTU,no direct source,0
+Q036,NTU,traceable,0
+Q036,NTU,traceable,0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,%,no direct source,0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,%,no direct source,0
+Q036,L/h,no direct source,0
+Q036,NTU,no direct source,0
+Q036,%,no direct source,0
+Q036,%,no direct source,0
+Q036,L/h,no direct source,0
+Q036,mg/L,no direct source,0
+Q036,NTU,traceable,0
+Q036,mg/L,no direct source,0
+Q036,min,traceable,0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,%,no direct source,0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,"operationally consistent, no direct source",0
+Q036,L/h,no direct source,0
+Q036,NTU,no direct source,0
+Q036,NTU,traceable,0
+Q036,L/h,no direct source,0
+Q036,L/h,no direct source,0
+Q036,L/h,no direct source,0
+Q036,mg/L,no direct source,0
+Q036,mg/L,no direct source,0
+Q036,L/h,no direct source,0
+Q036,L/h,no direct source,0
+Q036,NTU,traceable,0
+Q036,mg/L,no direct source,0
+Q036,mg/L,no direct source,0
+Q036,L/h,no direct source,0
+Q036,L/h,no direct source,0
+Q036,NTU,traceable,0
+Q036,mg/L,no direct source,0
+Q036,min,no direct source,0
+Q036,pH,traceable,1
+Q037,NTU,traceable,1
+Q037,NTU,no direct source,0
+Q037,m³/h,traceable,1
+Q037,NTU,no direct source,0
+Q037,L/h,traceable,0
+Q037,L/h,traceable,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,mg/L,no direct source,0
+Q037,NTU,no direct source,0
+Q037,L/h,traceable,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,mg/L,no direct source,0
+Q037,NTU,no direct source,0
+Q037,L/h,traceable,0
+Q037,L/h,traceable,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,mg/L,no direct source,0
+Q037,NTU,no direct source,0
+Q037,NTU,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,NTU,no direct source,0
+Q037,NTU,traceable,1
+Q037,NTU,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,m³/h,traceable,1
+Q037,NTU,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,traceable,0
+Q037,%,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,traceable,0
+Q037,%,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,%,no direct source,0
+Q037,NTU,no direct source,0
+Q037,m³/h,traceable,0
+Q037,NTU,traceable,1
+Q037,NTU,no direct source,0
+Q037,L/h,no direct source,0
+Q037,NTU,no direct source,0
+Q037,L/h,no direct source,0
+Q037,min,traceable,0
+Q037,L/h,traceable,0
+Q037,L/h,traceable,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,traceable,0
+Q037,L/h,no direct source,0
+Q037,NTU,no direct source,0
+Q037,NTU,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,mg/L,no direct source,0
+Q037,mg/L,no direct source,0
+Q037,L/h,"operationally consistent, no direct source",0
+Q037,NTU,traceable,1
+Q037,NTU,no direct source,0
+Q037,mg/L,no direct source,0
+Q037,mg/L,no direct source,0
+Q037,L/h,no direct source,0
+Q037,L/h,no direct source,0
+Q037,NTU,no direct source,0
+Q037,mg/L,no direct source,0
+Q037,min,no direct source,0
+Q038,NTU,traceable,1
+Q038,NTU,traceable,1
+Q038,NTU,no direct source,0
+Q038,NTU,no direct source,0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,NTU,no direct source,0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,NTU,traceable,1
+Q038,NTU,traceable,1
+Q038,NTU,no direct source,0
+Q038,L/h,no direct source,0
+Q038,m³/h,traceable,1
+Q038,NTU,traceable,0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,%,no direct source,0
+Q038,L/h,no direct source,0
+Q038,L/h,no direct source,0
+Q038,%,no direct source,0
+Q038,L/h,no direct source,0
+Q038,L/h,no direct source,0
+Q038,min,traceable,0
+Q038,L/h,no direct source,0
+Q038,L/h,no direct source,0
+Q038,mg/L,no direct source,0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,"operationally consistent, no direct source",0
+Q038,L/h,no direct source,0
+Q038,NTU,traceable,0
+Q038,NTU,no direct source,0
+Q038,NTU,traceable,0
+Q038,L/h,no direct source,0
+Q038,L/h,no direct source,0
+Q038,mg/L,no direct source,0
+Q038,mg/L,no direct source,0
+Q038,L/h,no direct source,0
+Q038,L/h,no direct source,0
+Q038,NTU,traceable,0
+Q038,NTU,no direct source,0
+Q038,NTU,traceable,0
+Q038,mg/L,no direct source,0
+Q038,mg/L,no direct source,0
+Q038,L/h,no direct source,0
+Q038,L/h,no direct source,0
+Q038,NTU,traceable,0
+Q038,mg/L,no direct source,0
+Q038,min,no direct source,0
+Q039,m³/h,traceable,1
+Q039,NTU,traceable,0
+Q039,m³/h,traceable,1
+Q039,NTU,traceable,1
+Q039,m³/h,traceable,1
+Q039,NTU,traceable,0
+Q039,NTU,no direct source,0
+Q039,m³/h,no direct source,0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,m³/h,traceable,0
+Q039,m³/h,no direct source,0
+Q039,m³/h,traceable,1
+Q039,NTU,traceable,0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,%,no direct source,0
+Q039,m³/h,traceable,0
+Q039,m³/h,no direct source,0
+Q039,%,no direct source,0
+Q039,%,no direct source,0
+Q039,NTU,traceable,0
+Q039,NTU,no direct source,0
+Q039,%,no direct source,0
+Q039,L/h,no direct source,0
+Q039,L/h,no direct source,0
+Q039,mg/L,no direct source,0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,"operationally consistent, no direct source",0
+Q039,L/h,no direct source,0
+Q039,NTU,no direct source,0
+Q039,NTU,no direct source,0
+Q039,NTU,no direct source,0
+Q039,L/h,no direct source,0
+Q039,L/h,no direct source,0
+Q039,mg/L,no direct source,0
+Q039,mg/L,no direct source,0
+Q039,L/h,no direct source,0
+Q039,L/h,no direct source,0
+Q039,m³/h,traceable,0
+Q039,NTU,no direct source,0
+Q039,mg/L,no direct source,0
+Q039,mg/L,no direct source,0
+Q039,L/h,no direct source,0
+Q039,L/h,no direct source,0
+Q039,NTU,no direct source,0
+Q039,mg/L,no direct source,0
+Q039,min,no direct source,0
+Q039,pH,traceable,1
+Q039,pH,no direct source,0
+Q039,pH,no direct source,0
+Q040,L/h,no direct source,0
+Q040,m³/h,traceable,1
+Q040,m³/h,traceable,1
+Q040,NTU,traceable,1
+Q040,m³/h,traceable,1
+Q040,NTU,traceable,0
+Q040,NTU,no direct source,0
+Q040,m³/h,traceable,0
+Q040,L/h,traceable,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,m³/h,traceable,0
+Q040,m³/h,traceable,0
+Q040,NTU,traceable,0
+Q040,NTU,no direct source,0
+Q040,NTU,no direct source,0
+Q040,L/h,traceable,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,%,no direct source,0
+Q040,m³/h,traceable,1
+Q040,NTU,traceable,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,%,no direct source,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,%,no direct source,0
+Q040,m³/h,traceable,0
+Q040,m³/h,no direct source,0
+Q040,NTU,traceable,0
+Q040,NTU,no direct source,0
+Q040,L/h,no direct source,0
+Q040,L/h,no direct source,0
+Q040,%,no direct source,0
+Q040,%,no direct source,0
+Q040,L/h,no direct source,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,traceable,0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,L/h,"operationally consistent, no direct source",0
+Q040,NTU,no direct source,0
+Q040,NTU,no direct source,0
+Q040,L/h,no direct source,0
+Q040,NTU,no direct source,0
+Q040,L/h,no direct source,0
+Q040,NTU,traceable,0
+Q040,NTU,no direct source,0
+Q040,NTU,no direct source,0
+Q040,NTU,traceable,0
+Q040,NTU,no direct source,0
+Q040,NTU,no direct source,0
+Q040,mg/L,no direct source,0
+Q040,mg/L,no direct source,0
+Q040,L/h,no direct source,0
+Q040,L/h,no direct source,0
+Q040,NTU,no direct source,0
+Q040,mg/L,no direct source,0
+Q040,min,no direct source,0
+Q040,pH,undecidable,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,m³/h,traceable,1
+Q041,NTU,traceable,1
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,no direct source,0
+Q041,m³/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,m³/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,%,no direct source,0
+Q041,%,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,m³/h,traceable,1
+Q041,NTU,traceable,0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,%,no direct source,0
+Q041,%,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,%,no direct source,0
+Q041,NTU,traceable,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,traceable,0
+Q041,m³/h,traceable,0
+Q041,L/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,m³/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,L/h,"operationally consistent, no direct source",0
+Q041,NTU,no direct source,0
+Q041,NTU,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,traceable,0
+Q041,NTU,no direct source,0
+Q041,NTU,no direct source,0
+Q041,NTU,no direct source,0
+Q041,mg/L,no direct source,0
+Q041,mg/L,no direct source,0
+Q041,L/h,no direct source,0
+Q041,L/h,no direct source,0
+Q041,NTU,no direct source,0
+Q041,mg/L,no direct source,0
+Q041,L/h,no direct source,0
+Q041,min,no direct source,0
+Q042,NTU,traceable,1
+Q042,m³/h,traceable,1
+Q042,NTU,traceable,1
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,NTU,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,%,no direct source,0
+Q042,m³/h,traceable,1
+Q042,NTU,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,%,no direct source,0
+Q042,%,no direct source,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,%,no direct source,0
+Q042,%,no direct source,0
+Q042,L/h,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,%,no direct source,0
+Q042,%,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,%,no direct source,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,mg/L,no direct source,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,traceable,0
+Q042,L/h,traceable,0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,L/h,"operationally consistent, no direct source",0
+Q042,mg/L,no direct source,0
+Q042,L/h,no direct source,0
+Q042,L/h,no direct source,0
+Q042,mg/L,no direct source,0
+Q042,min,no direct source,0
+Q042,pH,traceable,1
+Q042,pH,traceable,1
+Q042,pH,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,NTU,traceable,1
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,NTU,traceable,0
+Q043,L/h,traceable,0
+Q043,L/h,traceable,0
+Q043,L/h,traceable,0
+Q043,m³/h,no direct source,0
+Q043,L/h,traceable,0
+Q043,L/h,traceable,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,NTU,traceable,0
+Q043,L/h,traceable,0
+Q043,L/h,traceable,0
+Q043,%,no direct source,0
+Q043,L/h,traceable,0
+Q043,L/h,traceable,0
+Q043,%,no direct source,0
+Q043,NTU,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,traceable,0
+Q043,L/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,%,no direct source,0
+Q043,NTU,no direct source,0
+Q043,NTU,no direct source,0
+Q043,min,no direct source,0
+Q043,NTU,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,"operationally consistent, no direct source",0
+Q043,L/h,"operationally consistent, no direct source",0
+Q043,L/h,traceable,0
+Q043,NTU,no direct source,0
+Q043,L/h,no direct source,0
+Q043,NTU,no direct source,0
+Q043,L/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,m³/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,NTU,no direct source,0
+Q043,mg/L,no direct source,0
+Q043,mg/L,no direct source,0
+Q043,L/h,no direct source,0
+Q043,L/h,no direct source,0
+Q043,NTU,no direct source,0
+Q043,mg/L,no direct source,0
+Q043,L/h,no direct source,0
+Q043,min,no direct source,0
+Q044,L/h,traceable,0
+Q044,L/h,traceable,0
+Q044,NTU,traceable,0
+Q044,NTU,traceable,0
+Q044,L/h,no direct source,0
+Q044,%,no direct source,0
+Q044,L/h,no direct source,0
+Q044,L/h,no direct source,0
+Q044,NTU,traceable,1
+Q044,NTU,no direct source,0
+Q044,L/h,no direct source,0
+Q044,L/h,no direct source,0
+Q044,NTU,traceable,1
+Q044,L/h,no direct source,0
+Q044,NTU,no direct source,0
+Q044,L/h,no direct source,0
+Q044,NTU,no direct source,0
+Q044,L/h,no direct source,0
+Q044,min,no direct source,0
+Q044,L/h,no direct source,0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,m³/h,no direct source,0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,m³/h,no direct source,0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,mg/L,no direct source,0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,mg/L,no direct source,0
+Q045,L/h,"operationally consistent, no direct source",0
+Q045,L/h,no direct source,0
+Q045,mg/L,no direct source,0
+Q045,L/h,no direct source,0
+Q045,L/h,no direct source,0
+Q045,mg/L,no direct source,0
+Q045,mg/L,no direct source,0
+Q045,min,no direct source,0
+Q045,L/h,no direct source,0
+Q045,L/h,no direct source,0
+Q045,L/h,no direct source,0
+Q046,NTU,no direct source,0
+Q047,m³/h,traceable,1
+Q047,L/h,traceable,0
+Q047,L/h,"operationally consistent, no direct source",0
+Q047,min,no direct source,0
+Q047,NTU,no direct source,0
+Q047,NTU,no direct source,0
+Q047,L/h,traceable,0
+Q047,L/h,"operationally consistent, no direct source",0
+Q047,L/h,"operationally consistent, no direct source",0
+Q047,L/h,"operationally consistent, no direct source",0
+Q047,m³/h,traceable,1
+Q047,NTU,no direct source,0
+Q047,m³/h,no direct source,0
+Q047,NTU,no direct source,0
+Q047,NTU,no direct source,0
+Q047,L/h,traceable,0
+Q047,L/h,traceable,0
+Q047,m³/h,no direct source,0
+Q047,NTU,no direct source,0
+Q047,NTU,no direct source,0
+Q047,L/h,traceable,0
+Q047,L/h,traceable,0
+Q047,m³/h,no direct source,0
+Q047,NTU,no direct source,0
+Q047,NTU,no direct source,0
+Q047,L/h,traceable,0
+Q047,L/h,traceable,0
+Q047,L/h,traceable,0
+Q047,L/h,"operationally consistent, no direct source",0
+Q047,L/h,traceable,0
+Q047,L/h,traceable,0
+Q047,%,no direct source,0
+Q047,NTU,no direct source,0
+Q047,NTU,no direct source,0
+Q047,NTU,no direct source,0
+Q047,L/h,"operationally consistent, no direct source",0
+Q048,%,no direct source,0
+Q049,NTU,traceable,1
+Q049,L/h,"operationally consistent, no direct source",0
+Q049,NTU,traceable,1
+Q049,L/h,"operationally consistent, no direct source",0
+Q049,L/h,"operationally consistent, no direct source",0
+Q050,NTU,traceable,0
+Q051,min,traceable,0
+Q051,min,no direct source,0
+Q051,min,traceable,0
+Q051,min,traceable,0
+Q051,min,no direct source,0
+Q051,min,traceable,0
+Q052,L/h,no direct source,0
+Q052,L/h,no direct source,0
+Q052,L/h,no direct source,0
+Q052,%,no direct source,0
+Q052,L/h,no direct source,0
+Q052,L/h,no direct source,0
+Q052,m³/h,traceable,1
+Q052,NTU,traceable,1
+Q053,NTU,no direct source,0
+Q053,L/h,"operationally consistent, no direct source",0
+Q054,L/h,no direct source,0
+Q054,NTU,traceable,1
+Q054,L/h,"operationally consistent, no direct source",0
+Q054,L/h,"operationally consistent, no direct source",0
+Q054,L/h,"operationally consistent, no direct source",0
+Q054,L/h,"operationally consistent, no direct source",0
+Q054,L/h,no direct source,0
+Q054,L/h,no direct source,0
+Q054,L/h,no direct source,0
+Q054,m³/h,no direct source,0
+Q054,NTU,traceable,0
+Q054,L/h,no direct source,0
+Q054,L/h,no direct source,0
+Q054,m³/h,no direct source,0
+Q054,NTU,traceable,1
+Q055,NTU,no direct source,0
+Q055,L/h,"operationally consistent, no direct source",0
+Q055,NTU,no direct source,0
+Q055,NTU,traceable,1
+Q055,NTU,no direct source,0
+Q055,NTU,no direct source,0
+Q055,m³/h,no direct source,0
+Q055,L/h,"operationally consistent, no direct source",0
+Q055,NTU,no direct source,0
+Q055,L/h,"operationally consistent, no direct source",0
+Q056,NTU,traceable,1
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,traceable,0
+Q056,min,traceable,0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,traceable,0
+Q056,NTU,traceable,1
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,"operationally consistent, no direct source",0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,%,no direct source,0
+Q056,%,no direct source,0
+Q056,NTU,no direct source,0
+Q056,NTU,no direct source,0
+Q056,NTU,traceable,0
+Q056,L/h,no direct source,0
+Q056,NTU,traceable,1
+Q056,m³/h,traceable,1
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q056,L/h,traceable,0
+Q057,m³/h,no direct source,0
+Q057,L/h,traceable,0
+Q057,L/h,traceable,0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,L/h,traceable,0
+Q057,L/h,traceable,0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,NTU,no direct source,0
+Q057,L/h,traceable,0
+Q057,L/h,traceable,0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,L/h,traceable,0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,L/h,traceable,0
+Q057,L/h,traceable,0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,NTU,no direct source,0
+Q057,L/h,traceable,0
+Q057,L/h,traceable,0
+Q057,L/h,traceable,0
+Q057,L/h,"operationally consistent, no direct source",0
+Q057,%,no direct source,0
+Q057,m³/h,no direct source,0
+Q058,NTU,traceable,1
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,traceable,0
+Q058,min,no direct source,0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,traceable,0
+Q058,NTU,traceable,1
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,"operationally consistent, no direct source",0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,%,no direct source,0
+Q058,%,no direct source,0
+Q058,NTU,no direct source,0
+Q058,NTU,no direct source,0
+Q058,NTU,traceable,0
+Q058,L/h,no direct source,0
+Q058,NTU,traceable,1
+Q058,m³/h,traceable,1
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q058,L/h,traceable,0
+Q059,NTU,traceable,1
+Q059,NTU,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,min,traceable,0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,NTU,traceable,1
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,"operationally consistent, no direct source",0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,%,no direct source,0
+Q059,%,no direct source,0
+Q059,NTU,no direct source,0
+Q059,NTU,no direct source,0
+Q059,L/h,no direct source,0
+Q059,L/h,no direct source,0
+Q059,%,no direct source,0
+Q059,NTU,traceable,1
+Q059,m³/h,traceable,1
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,L/h,traceable,0
+Q059,pH,traceable,1
+Q059,pH,traceable,1
+Q059,pH,traceable,1
+Q059,pH,traceable,1
+Q059,pH,traceable,1
+Q060,NTU,traceable,1
+Q060,NTU,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,min,traceable,0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,NTU,traceable,1
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,"operationally consistent, no direct source",0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,%,no direct source,0
+Q060,%,no direct source,0
+Q060,NTU,no direct source,0
+Q060,NTU,no direct source,0
+Q060,L/h,no direct source,0
+Q060,L/h,no direct source,0
+Q060,%,no direct source,0
+Q060,NTU,traceable,1
+Q060,m³/h,traceable,1
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,L/h,traceable,0
+Q060,pH,traceable,1
+Q060,pH,traceable,1
+Q060,pH,traceable,1
+Q060,pH,traceable,1
+Q060,pH,traceable,1
+Q061,NTU,no direct source,0
+Q061,NTU,traceable,0
+Q061,m³/h,traceable,1
+Q061,L/h,"operationally consistent, no direct source",0
+Q061,L/h,"operationally consistent, no direct source",0
+Q062,NTU,traceable,1
+Q062,NTU,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,traceable,0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,min,traceable,0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,traceable,0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,NTU,traceable,1
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,"operationally consistent, no direct source",0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,%,no direct source,0
+Q062,%,no direct source,0
+Q062,%,no direct source,0
+Q062,%,no direct source,0
+Q062,L/h,no direct source,0
+Q062,L/h,no direct source,0
+Q062,%,no direct source,0
+Q062,NTU,traceable,1
+Q062,m³/h,traceable,1
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,L/h,traceable,0
+Q062,pH,traceable,1
+Q062,pH,traceable,1
+Q062,pH,traceable,1
+Q062,pH,traceable,1
+Q062,pH,traceable,1
+Q063,NTU,traceable,1
+Q063,NTU,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,min,traceable,0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,NTU,traceable,1
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,"operationally consistent, no direct source",0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,%,no direct source,0
+Q063,%,no direct source,0
+Q063,NTU,traceable,0
+Q063,NTU,no direct source,0
+Q063,L/h,no direct source,0
+Q063,L/h,no direct source,0
+Q063,%,no direct source,0
+Q063,NTU,traceable,1
+Q063,m³/h,traceable,1
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,L/h,traceable,0
+Q063,pH,traceable,1
+Q063,pH,traceable,1
+Q063,pH,traceable,1
+Q063,pH,traceable,1
+Q063,pH,traceable,1
+Q064,NTU,traceable,1
+Q064,NTU,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,min,traceable,0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,NTU,traceable,1
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,"operationally consistent, no direct source",0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,%,no direct source,0
+Q064,%,no direct source,0
+Q064,NTU,traceable,0
+Q064,NTU,no direct source,0
+Q064,L/h,no direct source,0
+Q064,L/h,no direct source,0
+Q064,%,no direct source,0
+Q064,NTU,traceable,1
+Q064,m³/h,traceable,1
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,L/h,traceable,0
+Q064,pH,traceable,1
+Q064,pH,traceable,1
+Q064,pH,traceable,1
+Q064,pH,traceable,1
+Q064,pH,traceable,1
+Q065,L/h,"operationally consistent, no direct source",0
+Q066,NTU,traceable,1
+Q066,NTU,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,traceable,0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,min,traceable,0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,traceable,0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,NTU,traceable,1
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,"operationally consistent, no direct source",0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,%,no direct source,0
+Q066,%,no direct source,0
+Q066,%,no direct source,0
+Q066,%,no direct source,0
+Q066,m³/h,traceable,0
+Q066,L/h,no direct source,0
+Q066,L/h,no direct source,0
+Q066,%,no direct source,0
+Q066,NTU,traceable,1
+Q066,m³/h,traceable,1
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,L/h,traceable,0
+Q066,pH,traceable,1
+Q066,pH,traceable,1
+Q066,pH,traceable,1
+Q066,pH,traceable,1
+Q066,pH,traceable,1
+Q067,NTU,traceable,1
+Q067,NTU,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,min,traceable,0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,NTU,traceable,1
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,"operationally consistent, no direct source",0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,%,no direct source,0
+Q067,%,no direct source,0
+Q067,NTU,traceable,1
+Q067,NTU,no direct source,0
+Q067,NTU,no direct source,0
+Q067,L/h,no direct source,0
+Q067,L/h,no direct source,0
+Q067,%,no direct source,0
+Q067,NTU,traceable,1
+Q067,m³/h,traceable,1
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,L/h,traceable,0
+Q067,pH,traceable,1
+Q067,pH,traceable,1
+Q067,pH,traceable,1
+Q067,pH,traceable,1
+Q067,pH,traceable,1
+Q068,NTU,traceable,1
+Q068,NTU,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,min,traceable,0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,NTU,traceable,1
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,"operationally consistent, no direct source",0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,%,no direct source,0
+Q068,%,no direct source,0
+Q068,NTU,traceable,1
+Q068,NTU,no direct source,0
+Q068,NTU,no direct source,0
+Q068,L/h,no direct source,0
+Q068,L/h,no direct source,0
+Q068,%,no direct source,0
+Q068,NTU,traceable,1
+Q068,m³/h,traceable,1
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,L/h,traceable,0
+Q068,pH,traceable,1
+Q068,pH,traceable,1
+Q068,pH,traceable,1
+Q068,pH,traceable,1
+Q068,pH,traceable,1
+Q069,NTU,traceable,1
+Q069,NTU,no direct source,0
+Q069,NTU,traceable,1
+Q069,NTU,no direct source,0
+Q069,L/h,"operationally consistent, no direct source",0
+Q069,L/h,"operationally consistent, no direct source",0
+Q070,NTU,traceable,1
+Q070,NTU,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,traceable,0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,min,traceable,0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,traceable,0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,NTU,traceable,1
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,"operationally consistent, no direct source",0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,%,no direct source,0
+Q070,%,no direct source,0
+Q070,NTU,no direct source,0
+Q070,NTU,no direct source,0
+Q070,%,no direct source,0
+Q070,%,no direct source,0
+Q070,mg/L,no direct source,0
+Q070,L/h,no direct source,0
+Q070,L/h,no direct source,0
+Q070,%,no direct source,0
+Q070,NTU,traceable,1
+Q070,m³/h,traceable,1
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,L/h,traceable,0
+Q070,pH,traceable,1
+Q070,pH,traceable,1
+Q070,pH,traceable,1
+Q070,pH,traceable,1
+Q070,pH,traceable,1
+Q071,NTU,traceable,1
+Q071,NTU,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,min,traceable,0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,NTU,traceable,1
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,"operationally consistent, no direct source",0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,%,no direct source,0
+Q071,%,no direct source,0
+Q071,NTU,no direct source,0
+Q071,NTU,no direct source,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,no direct source,0
+Q071,L/h,no direct source,0
+Q071,%,no direct source,0
+Q071,NTU,traceable,1
+Q071,m³/h,traceable,1
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,L/h,traceable,0
+Q071,pH,traceable,1
+Q071,pH,traceable,1
+Q071,pH,traceable,1
+Q071,pH,traceable,1
+Q071,pH,traceable,1
+Q072,NTU,traceable,1
+Q072,NTU,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,min,traceable,0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,NTU,traceable,1
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,"operationally consistent, no direct source",0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,%,no direct source,0
+Q072,%,no direct source,0
+Q072,NTU,no direct source,0
+Q072,NTU,no direct source,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,no direct source,0
+Q072,L/h,no direct source,0
+Q072,%,no direct source,0
+Q072,NTU,traceable,1
+Q072,m³/h,traceable,1
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,L/h,traceable,0
+Q072,pH,traceable,1
+Q072,pH,traceable,1
+Q072,pH,traceable,1
+Q072,pH,traceable,1
+Q072,pH,traceable,1
+Q073,NTU,traceable,1
+Q073,NTU,no direct source,0
+Q073,NTU,traceable,1
+Q073,NTU,no direct source,0
+Q073,NTU,no direct source,0
+Q073,L/h,"operationally consistent, no direct source",0
+Q073,L/h,"operationally consistent, no direct source",0
+Q073,min,no direct source,0
+Q073,NTU,traceable,1
+Q073,pH,traceable,1
+Q073,pH,traceable,1
+Q073,pH,traceable,1
+Q073,pH,traceable,1
+Q073,pH,traceable,1
+Q074,NTU,traceable,1
+Q074,NTU,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,traceable,0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,min,traceable,0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,traceable,0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,NTU,traceable,1
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,"operationally consistent, no direct source",0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,%,no direct source,0
+Q074,%,no direct source,0
+Q074,NTU,no direct source,0
+Q074,NTU,no direct source,0
+Q074,mg/L,no direct source,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,no direct source,0
+Q074,L/h,no direct source,0
+Q074,%,no direct source,0
+Q074,NTU,traceable,1
+Q074,m³/h,traceable,1
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,L/h,traceable,0
+Q074,pH,traceable,1
+Q074,pH,traceable,1
+Q074,pH,traceable,1
+Q074,pH,traceable,1
+Q074,pH,traceable,1
+Q075,NTU,traceable,1
+Q075,NTU,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,min,traceable,0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,NTU,traceable,1
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,"operationally consistent, no direct source",0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,%,no direct source,0
+Q075,%,no direct source,0
+Q075,NTU,no direct source,0
+Q075,NTU,no direct source,0
+Q075,NTU,no direct source,0
+Q075,L/h,no direct source,0
+Q075,L/h,no direct source,0
+Q075,%,no direct source,0
+Q075,NTU,traceable,1
+Q075,m³/h,traceable,1
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,L/h,traceable,0
+Q075,pH,traceable,1
+Q075,pH,traceable,1
+Q075,pH,traceable,1
+Q075,pH,traceable,1
+Q075,pH,traceable,1
+Q076,NTU,traceable,1
+Q076,NTU,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,min,traceable,0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,NTU,traceable,1
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,"operationally consistent, no direct source",0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,%,no direct source,0
+Q076,%,no direct source,0
+Q076,NTU,no direct source,0
+Q076,NTU,no direct source,0
+Q076,NTU,no direct source,0
+Q076,L/h,no direct source,0
+Q076,L/h,no direct source,0
+Q076,%,no direct source,0
+Q076,NTU,traceable,1
+Q076,m³/h,traceable,1
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,L/h,traceable,0
+Q076,pH,traceable,1
+Q076,pH,traceable,1
+Q076,pH,traceable,1
+Q076,pH,traceable,1
+Q076,pH,traceable,1
+Q077,NTU,no direct source,0
+Q077,NTU,traceable,1
+Q077,NTU,traceable,1
+Q077,m³/h,traceable,1
+Q078,NTU,traceable,1
+Q078,NTU,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,traceable,0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,min,traceable,0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,traceable,0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,NTU,traceable,1
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,"operationally consistent, no direct source",0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,%,no direct source,0
+Q078,%,no direct source,0
+Q078,mg/L,no direct source,0
+Q078,mg/L,no direct source,0
+Q078,%,no direct source,0
+Q078,%,no direct source,0
+Q078,L/h,no direct source,0
+Q078,L/h,no direct source,0
+Q078,%,no direct source,0
+Q078,NTU,traceable,1
+Q078,m³/h,traceable,1
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,L/h,traceable,0
+Q078,pH,traceable,1
+Q078,pH,traceable,1
+Q078,pH,traceable,1
+Q078,pH,traceable,1
+Q078,pH,traceable,1
+Q079,NTU,traceable,1
+Q079,NTU,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,min,traceable,0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,NTU,traceable,1
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,"operationally consistent, no direct source",0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,%,no direct source,0
+Q079,%,no direct source,0
+Q079,NTU,no direct source,0
+Q079,NTU,no direct source,0
+Q079,NTU,no direct source,0
+Q079,L/h,no direct source,0
+Q079,L/h,no direct source,0
+Q079,%,no direct source,0
+Q079,NTU,traceable,1
+Q079,m³/h,traceable,1
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,L/h,traceable,0
+Q079,pH,traceable,1
+Q079,pH,traceable,1
+Q079,pH,traceable,1
+Q079,pH,traceable,1
+Q079,pH,traceable,1
+Q080,NTU,traceable,1
+Q080,NTU,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,min,traceable,0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,NTU,traceable,1
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,"operationally consistent, no direct source",0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,%,no direct source,0
+Q080,%,no direct source,0
+Q080,NTU,no direct source,0
+Q080,NTU,no direct source,0
+Q080,NTU,no direct source,0
+Q080,L/h,no direct source,0
+Q080,L/h,no direct source,0
+Q080,%,no direct source,0
+Q080,NTU,traceable,1
+Q080,m³/h,traceable,1
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,L/h,traceable,0
+Q080,pH,traceable,1
+Q080,pH,traceable,1
+Q080,pH,traceable,1
+Q080,pH,traceable,1
+Q080,pH,traceable,1
+Q081,NTU,no direct source,0
+Q081,NTU,traceable,1
+Q081,NTU,traceable,0
+Q081,NTU,traceable,0
+Q081,min,no direct source,0
+Q082,NTU,traceable,0
+Q082,m³/h,traceable,0
+Q082,NTU,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,traceable,0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,min,traceable,0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,traceable,0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,NTU,traceable,1
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,"operationally consistent, no direct source",0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,%,no direct source,0
+Q082,%,no direct source,0
+Q082,mg/L,no direct source,0
+Q082,mg/L,no direct source,0
+Q082,L/h,no direct source,0
+Q082,L/h,no direct source,0
+Q082,%,no direct source,0
+Q082,m³/h,traceable,1
+Q082,NTU,traceable,1
+Q082,m³/h,traceable,1
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,L/h,traceable,0
+Q082,m³/h,traceable,1
+Q082,pH,traceable,1
+Q082,pH,traceable,1
+Q082,pH,traceable,1
+Q082,pH,traceable,1
+Q082,pH,traceable,1
+Q083,NTU,traceable,0
+Q083,m³/h,traceable,0
+Q083,NTU,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,min,traceable,0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,NTU,traceable,1
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,"operationally consistent, no direct source",0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,%,no direct source,0
+Q083,%,no direct source,0
+Q083,NTU,no direct source,0
+Q083,NTU,no direct source,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,no direct source,0
+Q083,L/h,no direct source,0
+Q083,%,no direct source,0
+Q083,m³/h,traceable,1
+Q083,NTU,traceable,1
+Q083,m³/h,traceable,1
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,L/h,traceable,0
+Q083,m³/h,traceable,1
+Q083,pH,traceable,1
+Q083,pH,traceable,1
+Q083,pH,traceable,1
+Q083,pH,traceable,1
+Q083,pH,traceable,1
+Q084,NTU,traceable,0
+Q084,m³/h,traceable,0
+Q084,NTU,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,min,traceable,0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,NTU,traceable,1
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,"operationally consistent, no direct source",0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,%,no direct source,0
+Q084,%,no direct source,0
+Q084,NTU,no direct source,0
+Q084,NTU,no direct source,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,no direct source,0
+Q084,L/h,no direct source,0
+Q084,%,no direct source,0
+Q084,m³/h,traceable,1
+Q084,NTU,traceable,1
+Q084,m³/h,traceable,1
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,L/h,traceable,0
+Q084,m³/h,traceable,1
+Q084,pH,traceable,1
+Q084,pH,traceable,1
+Q084,pH,traceable,1
+Q084,pH,traceable,1
+Q084,pH,traceable,1
+Q085,NTU,traceable,1
+Q085,m³/h,traceable,1
+Q085,NTU,traceable,1
+Q085,NTU,traceable,1
+Q085,NTU,no direct source,0
+Q085,NTU,traceable,1
+Q085,NTU,traceable,0
+Q085,pH,traceable,1
+Q086,NTU,traceable,0
+Q086,m³/h,traceable,0
+Q086,NTU,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,traceable,0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,min,traceable,0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,traceable,0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,NTU,traceable,1
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,"operationally consistent, no direct source",0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,%,no direct source,0
+Q086,%,no direct source,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,no direct source,0
+Q086,L/h,no direct source,0
+Q086,%,no direct source,0
+Q086,m³/h,traceable,1
+Q086,NTU,traceable,1
+Q086,m³/h,traceable,1
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,L/h,traceable,0
+Q086,m³/h,traceable,1
+Q086,pH,traceable,1
+Q086,pH,traceable,1
+Q086,pH,traceable,1
+Q086,pH,traceable,1
+Q086,pH,traceable,1
+Q087,NTU,traceable,0
+Q087,m³/h,traceable,0
+Q087,NTU,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,min,traceable,0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,NTU,traceable,1
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,"operationally consistent, no direct source",0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,%,no direct source,0
+Q087,%,no direct source,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,no direct source,0
+Q087,L/h,no direct source,0
+Q087,%,no direct source,0
+Q087,m³/h,traceable,1
+Q087,NTU,traceable,1
+Q087,m³/h,traceable,1
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,L/h,traceable,0
+Q087,m³/h,traceable,1
+Q087,pH,traceable,1
+Q087,pH,traceable,1
+Q087,pH,traceable,1
+Q087,pH,traceable,1
+Q087,pH,traceable,1
+Q088,NTU,traceable,0
+Q088,m³/h,traceable,0
+Q088,NTU,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,min,traceable,0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,NTU,traceable,1
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,"operationally consistent, no direct source",0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,%,no direct source,0
+Q088,%,no direct source,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,no direct source,0
+Q088,L/h,no direct source,0
+Q088,%,no direct source,0
+Q088,m³/h,traceable,1
+Q088,NTU,traceable,1
+Q088,m³/h,traceable,1
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,L/h,traceable,0
+Q088,m³/h,traceable,1
+Q088,pH,traceable,1
+Q088,pH,traceable,1
+Q088,pH,traceable,1
+Q088,pH,traceable,1
+Q088,pH,traceable,1
+Q089,NTU,no direct source,0
+Q089,NTU,traceable,1
+Q090,NTU,traceable,0
+Q090,m³/h,traceable,0
+Q090,NTU,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,traceable,0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,min,traceable,0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,traceable,0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,NTU,traceable,1
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,"operationally consistent, no direct source",0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,%,no direct source,0
+Q090,%,no direct source,0
+Q090,L/h,traceable,0
+Q090,L/h,no direct source,0
+Q090,L/h,no direct source,0
+Q090,%,no direct source,0
+Q090,m³/h,traceable,1
+Q090,NTU,traceable,1
+Q090,m³/h,traceable,1
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,L/h,traceable,0
+Q090,m³/h,traceable,1
+Q090,pH,traceable,1
+Q090,pH,traceable,1
+Q090,pH,traceable,1
+Q090,pH,traceable,1
+Q090,pH,traceable,1

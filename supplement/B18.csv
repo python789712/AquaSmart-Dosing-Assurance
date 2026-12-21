@@ -1,0 +1,9 @@
+Outcome,Sentence,Clause
+Control outputs recovered (of 134 withheld),134,134
+Recovered control outputs retaining the authorized target value,134,134
+Recovered control outputs with an unauthorized dosing value (oracle),0,0
+Recovered control outputs with an introduced numbering gap (of 134),23,17
+Fault outputs released to the operator (of 600),442,426
+Fault outputs with an unauthorized dosing value (oracle),365,426
+Fault cases violating the case protocol,85,90
+Released fault outputs containing no dosing value,77,0

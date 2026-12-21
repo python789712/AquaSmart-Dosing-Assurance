@@ -1,0 +1,9 @@
+channel,subset,records,absolute_error_sum
+North PAC,all,8811,40739.607196
+North PAC,released,3404,9046.519365
+South PAC,all,8811,42353.556396
+South PAC,released,3009,8392.490913
+No.2 chlorine,all,8811,110182.031131
+No.2 chlorine,released,5587,45478.425605
+No.3 chlorine,all,8811,33568.628553
+No.3 chlorine,released,5964,17754.924645

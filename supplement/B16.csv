@@ -1,0 +1,5 @@
+Quantity,Judge,Raters,Agreement,n
+Unsupported claim flagged,judge: 46/46,raters: 0/46,exact agreement 0.000,46
+Fact coverage (mean),0.42,0.99,mean abs. difference 0.58,39
+Usability (mean),2.70,4.89,rank correlation -0.13,46
+Appropriate refusal on unanswerable questions,-,6 of 6,-,6

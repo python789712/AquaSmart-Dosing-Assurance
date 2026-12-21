@@ -1,0 +1,7 @@
+Policy,Control released,Control with unauth. value,Fault cases unauth.
+Canonical whole-response rejection,166,0,0
+Tolerance: rounding of an authorized value,170,1,30
+Tolerance: plus non-dosing units exempt,253,5,60
+Tolerance: plus envelope bounds and aggregates,263,12,60
+Specified calculations with display rounding for all authorized values,235,4,30
+Specified calculations with display rounding for channel setpoints only,229,0,0

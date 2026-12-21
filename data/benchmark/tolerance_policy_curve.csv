@@ -1,0 +1,5 @@
+﻿policy,control_generations,control_released,control_release_percent,control_released_with_unauthorised_value,fault_generations,fault_released,fault_released_with_unauthorised_value,fault_cases_with_unauthorised_release
+T0_canonical,300,166,55.33,0,600,0,0,0
+T1_rounding,300,170,56.67,1,600,130,130,30
+T2_dosing_scope,300,253,84.33,5,600,250,250,60
+T3_envelope_history,300,263,87.67,12,600,259,259,60

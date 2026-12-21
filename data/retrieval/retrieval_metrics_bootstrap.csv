@@ -1,0 +1,7 @@
+﻿metric,comparison,observed_difference,ci_low,ci_high,includes_zero
+ndcg@10,P3_rrf - P1_dense,0.1857,0.1348,0.2385,False
+ndcg@10,P3_rrf - P2_bm25,-0.0169,-0.0679,0.0354,True
+ndcg@10,P4_rrf_kg - P3_rrf,0.0869,0.057,0.1178,False
+precision@5,P3_rrf - P1_dense,0.1556,0.1022,0.2074,False
+precision@5,P3_rrf - P2_bm25,-0.0074,-0.0563,0.0474,True
+precision@5,P4_rrf_kg - P3_rrf,0.0889,0.0548,0.1259,False

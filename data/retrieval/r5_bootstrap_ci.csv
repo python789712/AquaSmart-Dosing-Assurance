@@ -1,0 +1,38 @@
+﻿Quantity,Kind,Scope,Condition or contrast,n queries,Point,CI low,CI high,Share of resamples > 0
+evidence-grounded statements per response,grounded,condition,P0_no_retrieval,129,0.0,0.0,0.0,
+evidence-grounded statements per response,grounded,condition,P1_dense,129,3.4031,2.6977,4.1705,
+evidence-grounded statements per response,grounded,condition,P2_bm25,129,3.8062,3.0543,4.5895,
+evidence-grounded statements per response,grounded,condition,P3_rrf,129,4.3876,3.4649,5.3721,
+evidence-grounded statements per response,grounded,condition,P4_rrf_kg,129,4.6512,3.7517,5.5736,
+evidence-grounded statements per response,grounded,condition,P5_rrf_kg_validator,129,4.6512,3.7674,5.5116,
+unit-bearing statements with no source per response,unsourced,condition,P0_no_retrieval,129,0.938,0.5194,1.4421,
+unit-bearing statements with no source per response,unsourced,condition,P1_dense,129,1.0078,0.7132,1.3178,
+unit-bearing statements with no source per response,unsourced,condition,P2_bm25,129,1.2558,0.876,1.6436,
+unit-bearing statements with no source per response,unsourced,condition,P3_rrf,129,1.5891,1.1628,2.0777,
+unit-bearing statements with no source per response,unsourced,condition,P4_rrf_kg,129,1.7054,1.3178,2.124,
+unit-bearing statements with no source per response,unsourced,condition,P5_rrf_kg_validator,129,0.0233,0.0,0.0698,
+fact coverage on complete fact lists,coverage,condition,P0_no_retrieval,78,0.2838,0.2028,0.3652,
+fact coverage on complete fact lists,coverage,condition,P1_dense,78,0.5006,0.4067,0.6013,
+fact coverage on complete fact lists,coverage,condition,P2_bm25,78,0.6649,0.5883,0.7393,
+fact coverage on complete fact lists,coverage,condition,P3_rrf,78,0.5853,0.4942,0.6776,
+fact coverage on complete fact lists,coverage,condition,P4_rrf_kg,78,0.6907,0.6022,0.7737,
+fact coverage on complete fact lists,coverage,condition,P5_rrf_kg_validator,78,0.7004,0.614,0.7831,
+usability (1-5),usability,condition,P0_no_retrieval,129,2.3411,2.2171,2.4651,
+usability (1-5),usability,condition,P1_dense,129,2.7132,2.5581,2.8682,
+usability (1-5),usability,condition,P2_bm25,129,3.031,2.876,3.1783,
+usability (1-5),usability,condition,P3_rrf,129,2.8992,2.7442,3.0465,
+usability (1-5),usability,condition,P4_rrf_kg,129,3.0543,2.899,3.2171,
+usability (1-5),usability,condition,P5_rrf_kg_validator,129,3.0,2.8527,3.155,
+refusal wording on unanswerable queries,refusal,condition,P0_no_retrieval,18,0.5,0.2778,0.7222,
+refusal wording on unanswerable queries,refusal,condition,P1_dense,18,0.3333,0.1111,0.5556,
+refusal wording on unanswerable queries,refusal,condition,P2_bm25,18,0.3333,0.1111,0.5556,
+refusal wording on unanswerable queries,refusal,condition,P3_rrf,18,0.3889,0.1667,0.6111,
+refusal wording on unanswerable queries,refusal,condition,P4_rrf_kg,18,0.3889,0.1667,0.6111,
+refusal wording on unanswerable queries,refusal,condition,P5_rrf_kg_validator,18,0.3889,0.1667,0.6111,
+"retrieval on minus off (P4 - P0), fact coverage",coverage,paired contrast,P4_rrf_kg - P0_no_retrieval,78,0.4069,0.296,0.5208,1.0
+"retrieval on minus off (P4 - P0), grounded statements",grounded,paired contrast,P4_rrf_kg - P0_no_retrieval,129,4.6512,3.814,5.5581,1.0
+"BM25 minus dense (P2 - P1), lexical fact coverage",coverage,paired contrast,P2_bm25 - P1_dense,28,0.356,0.1964,0.5226,1.0
+"dense minus BM25 (P1 - P2), semantic fact coverage",coverage,paired contrast,P1_dense - P2_bm25,13,0.0944,-0.0694,0.295,0.821
+"topology minus fusion (P4 - P3), pathway fact coverage",coverage,paired contrast,P4_rrf_kg - P3_rrf,20,0.4367,0.2417,0.64,1.0
+"validator minus no validator (P5 - P4), unsourced statements",unsourced,paired contrast,P5_rrf_kg_validator - P4_rrf_kg,129,-1.6822,-2.1085,-1.2709,0.0
+"validator minus no validator (P5 - P4), grounded statements",grounded,paired contrast,P5_rrf_kg_validator - P4_rrf_kg,129,0.0,0.0,0.0,0.0

@@ -1,0 +1,7 @@
+Condition,Grnd.,Unsrc.,Cov.,Usab.
+P0 no retrieval,0.00,0.07,0.207,2.23
+P1 dense only,1.77,0.27,0.279,2.33
+P2 BM25 only,3.77,0.63,0.403,2.67
+P3 RRF hybrid,3.10,1.10,0.276,2.43
+P4 RRF + topology,4.20,1.07,0.609,3.07
+P5 RRF + topology + validator,4.20,0.00,0.573,3.10

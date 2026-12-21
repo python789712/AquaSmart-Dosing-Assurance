@@ -1,0 +1,8 @@
+Item,Setting
+Generator,deepseek-chat (deepseek-flash in the execution records)
+Decoding,"Temperature 0.1 and a maximum of 4,096 output tokens."
+Response records,810 (135 questions × 6 conditions). P5 validates the corresponding P4 draft for each question.
+Judge,deepseek-v4-pro
+Judge calls,"810, every one parsed. No call returned reasoning tokens. Mean latency 2.9 s, maximum 7.0 s."
+Deterministic layer,"Numerical provenance, unit agreement, channel binding, dose envelope and refusal wording are decided by rules, not by the judge."
+Manual audit,"A stratified sample of 54 responses with the judge verdict, the rule verdict and an empty human column for third-party re-scoring."

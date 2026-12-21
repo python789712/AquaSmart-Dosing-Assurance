@@ -1,0 +1,21 @@
+Channel,Variant,Valid-arm coverage (%),Exclusion-arm detection (%),Released rows in exclusion arm,Blocked rows in exclusion arm
+North PAC,Full gate (I1^I3^I4),83.608,100.0,0,588
+North PAC,w/o I1,83.7715,95.2381,28,560
+North PAC,w/o I3,83.608,100.0,0,588
+North PAC,w/o I4,99.571,100.0,0,588
+North PAC,No gate (release everything),100.0,0.0,588,0
+South PAC,Full gate (I1^I3^I4),82.6977,100.0,0,588
+South PAC,w/o I1,82.8748,95.4082,27,561
+South PAC,w/o I3,82.6977,100.0,0,588
+South PAC,w/o I4,99.571,100.0,0,588
+South PAC,No gate (release everything),100.0,0.0,588,0
+No.2 chlorine,Full gate (I1^I3^I4),88.2843,100.0,0,588
+No.2 chlorine,w/o I1,88.5885,67.6871,190,398
+No.2 chlorine,w/o I3,88.2843,100.0,0,588
+No.2 chlorine,w/o I4,99.571,100.0,0,588
+No.2 chlorine,No gate (release everything),100.0,0.0,588,0
+No.3 chlorine,Full gate (I1^I3^I4),89.3126,100.0,0,588
+No.3 chlorine,w/o I1,89.5691,82.9932,100,488
+No.3 chlorine,w/o I3,89.3126,100.0,0,588
+No.3 chlorine,w/o I4,99.571,100.0,0,588
+No.3 chlorine,No gate (release everything),100.0,0.0,588,0

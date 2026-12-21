@@ -1,0 +1,4 @@
+Comparison,Raw agreement,Kappa,Weighted kappa
+rater A vs pre-annotation,0.890,0.821,0.933
+rater B vs pre-annotation,0.850,0.760,0.905
+rater A vs rater B,0.807,0.696,0.872

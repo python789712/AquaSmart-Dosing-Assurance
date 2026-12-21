@@ -1,0 +1,10 @@
+figure,title,page,x0_pt,y0_pt,x1_pt,y1_pt,format,file,distribution,source,source_sha256
+1,Treatment train and site photographs,4,34,317,510,609,"PNG, 288 dpi",Figure_01.png,repository,Figure_01.png,5c353d944bb0c8029e5066f82440ad1adb966fac4742ed162ffdfbfa1c346b43
+2,System architecture,,,,,,PNG from vector PDF,Figure_02.png,repository,Figure_02.pdf,8b9bd926833b6bae418e1b687f3ebe41de5aa0e2e6f2647837f64bc5762dd87b
+3,Response validation example,,,,,,PNG from vector PDF,Figure_03.png,repository,Figure_03.pdf,3199b23210b678ae3bad9c2ddfc0c97d7ba267c5721dbf863ba86958157c0fb2
+4,Temporal drift,13,34,49,510,335,"PNG, 288 dpi",Figure_04.png,repository,Figure_04.png,d173cf93bc7265130fdf293dc5bbdb83a8fa8be0947deedfdf803a87a07bb0b9
+5,Gate replay on two days,14,34,63,510,240,"PNG, 288 dpi",Figure_05.png,repository,Figure_05.png,1307357a4227a54dbd8a283d8a19b4c893b131a5b5b94e63f68aca5d06b38c14
+6,Coverage and error,14,34,377,510,557,"PNG, 288 dpi",Figure_06.png,repository,Figure_06.png,8e98e08a44be89c902de9aae0c71cdb84648bd984712a908eb4b0925293e7444
+7,Five estimators,15,34,57,510,236,"PNG, 288 dpi",Figure_07.png,repository,Figure_07.png,db874383846def734b4da30ca147868e04ed9892668430a67b63d93c5ccf4009
+8,Statement provenance,,,,,,PNG from vector PDF,Figure_08.png,repository,Figure_08.pdf,d53477ea5497af81c6b0e14835a75d893ccf079db0cb654f32a0c68df1e73311
+9,Release policies,,,,,,PNG from vector PDF,Figure_09.png,repository,Figure_09.pdf,b8560909adf47119dac1850fdd5b0146a8ee899d1318214a321a3ac6c2b2a21e

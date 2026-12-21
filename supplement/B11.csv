@@ -1,0 +1,9 @@
+Quantity,P4 before,P5 after
+Responses whose text the validator rewrote,63 of 135,-
+Unit-bearing statements removed or replaced,-,247
+Statements removed for having no source value,-,230
+Statements replaced for being expressed in another unit,-,17
+Unsourced statements per response,1.71,0.02
+Evidence-grounded statements per response,4.65,4.65
+Fact coverage,0.691,0.700
+Channel-binding errors per response,0.19,0.19

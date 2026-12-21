@@ -1,0 +1,333 @@
+Channel,Criterion,Coverage (%),Released MAE (L/h),Released rows,MAE p05 (L/h),MAE p95 (L/h)
+North PAC,I4 model-history deviation,0.0114,2.7584,1,,
+North PAC,I4 model-history deviation,5.0142,1.0411,440,,
+North PAC,I4 model-history deviation,10.0285,1.2475,880,,
+North PAC,I4 model-history deviation,15.0199,1.539,1318,,
+North PAC,I4 model-history deviation,20.0114,1.8052,1756,,
+North PAC,I4 model-history deviation,25.0142,2.0128,2195,,
+North PAC,I4 model-history deviation,30.0285,2.2388,2635,,
+North PAC,I4 model-history deviation,35.0313,2.4963,3074,,
+North PAC,I4 model-history deviation,40.0228,2.7189,3512,,
+North PAC,I4 model-history deviation,45.037,2.9406,3952,,
+North PAC,I4 model-history deviation,50.0057,3.149,4388,,
+North PAC,I4 model-history deviation,55.0427,3.333,4830,,
+North PAC,I4 model-history deviation,60.0228,3.5076,5267,,
+North PAC,I4 model-history deviation,65.1624,3.6811,5718,,
+North PAC,I4 model-history deviation,70.0285,3.8286,6145,,
+North PAC,I4 model-history deviation,74.9972,3.9836,6581,,
+North PAC,I4 model-history deviation,80.057,4.1354,7025,,
+North PAC,I4 model-history deviation,84.9915,4.269,7458,,
+North PAC,I4 model-history deviation,90.0399,4.4138,7901,,
+North PAC,I4 model-history deviation,95.0085,4.5614,8337,,
+North PAC,I4 model-history deviation,100.0,4.6259,8775,,
+North PAC,Feature-space Mahalanobis distance,0.0114,3.3083,1,,
+North PAC,Feature-space Mahalanobis distance,5.0028,4.4369,439,,
+North PAC,Feature-space Mahalanobis distance,10.0057,4.6252,878,,
+North PAC,Feature-space Mahalanobis distance,15.0085,4.8027,1317,,
+North PAC,Feature-space Mahalanobis distance,20.0,4.8297,1755,,
+North PAC,Feature-space Mahalanobis distance,25.0028,4.8489,2194,,
+North PAC,Feature-space Mahalanobis distance,30.0057,4.8516,2633,,
+North PAC,Feature-space Mahalanobis distance,34.9972,4.8813,3071,,
+North PAC,Feature-space Mahalanobis distance,40.0,4.8983,3510,,
+North PAC,Feature-space Mahalanobis distance,45.0028,4.8653,3949,,
+North PAC,Feature-space Mahalanobis distance,50.0057,4.8478,4388,,
+North PAC,Feature-space Mahalanobis distance,54.9972,4.8215,4826,,
+North PAC,Feature-space Mahalanobis distance,60.0,4.8092,5265,,
+North PAC,Feature-space Mahalanobis distance,65.0028,4.8077,5704,,
+North PAC,Feature-space Mahalanobis distance,69.9943,4.7892,6142,,
+North PAC,Feature-space Mahalanobis distance,74.9972,4.7587,6581,,
+North PAC,Feature-space Mahalanobis distance,80.0,4.7306,7020,,
+North PAC,Feature-space Mahalanobis distance,84.9915,4.7165,7458,,
+North PAC,Feature-space Mahalanobis distance,89.9943,4.6891,7897,,
+North PAC,Feature-space Mahalanobis distance,94.9972,4.6601,8336,,
+North PAC,Feature-space Mahalanobis distance,100.0,4.6259,8775,,
+North PAC,Random withholding (equal coverage),5.0028,4.6018,439,4.4589,4.7391
+North PAC,Random withholding (equal coverage),10.0057,4.6283,878,4.4975,4.7371
+North PAC,Random withholding (equal coverage),14.9972,4.6166,1316,4.5241,4.7198
+North PAC,Random withholding (equal coverage),20.0,4.6299,1755,4.5567,4.6953
+North PAC,Random withholding (equal coverage),25.0028,4.6197,2194,4.5524,4.7016
+North PAC,Random withholding (equal coverage),30.0057,4.6231,2633,4.5647,4.6774
+North PAC,Random withholding (equal coverage),34.9972,4.6247,3071,4.5793,4.6712
+North PAC,Random withholding (equal coverage),40.0,4.6165,3510,4.5746,4.6748
+North PAC,Random withholding (equal coverage),45.0028,4.6201,3949,4.5784,4.6674
+North PAC,Random withholding (equal coverage),50.0057,4.6238,4388,4.589,4.6605
+North PAC,Random withholding (equal coverage),54.9972,4.6248,4826,4.588,4.6539
+North PAC,Random withholding (equal coverage),60.0,4.6231,5265,4.5863,4.6522
+North PAC,Random withholding (equal coverage),65.0028,4.623,5704,4.5895,4.6557
+North PAC,Random withholding (equal coverage),70.0057,4.6252,6143,4.601,4.6453
+North PAC,Random withholding (equal coverage),74.9972,4.6256,6581,4.5974,4.6527
+North PAC,Random withholding (equal coverage),80.0,4.6266,7020,4.6061,4.6504
+North PAC,Random withholding (equal coverage),85.0028,4.6264,7459,4.611,4.641
+North PAC,Random withholding (equal coverage),90.0057,4.6261,7898,4.6094,4.6369
+North PAC,Random withholding (equal coverage),94.9972,4.6265,8336,4.6173,4.6343
+North PAC,Random withholding (equal coverage),100.0,4.6259,8775,4.6259,4.6259
+North PAC,"Oracle (residual-ranked, non-deployable)",5.0028,0.3128,439,,
+North PAC,"Oracle (residual-ranked, non-deployable)",10.0057,0.5823,878,,
+North PAC,"Oracle (residual-ranked, non-deployable)",14.9972,0.8496,1316,,
+North PAC,"Oracle (residual-ranked, non-deployable)",20.0,1.1246,1755,,
+North PAC,"Oracle (residual-ranked, non-deployable)",25.0028,1.3874,2194,,
+North PAC,"Oracle (residual-ranked, non-deployable)",30.0057,1.6415,2633,,
+North PAC,"Oracle (residual-ranked, non-deployable)",34.9972,1.8949,3071,,
+North PAC,"Oracle (residual-ranked, non-deployable)",40.0,2.1535,3510,,
+North PAC,"Oracle (residual-ranked, non-deployable)",45.0028,2.4089,3949,,
+North PAC,"Oracle (residual-ranked, non-deployable)",50.0057,2.654,4388,,
+North PAC,"Oracle (residual-ranked, non-deployable)",54.9972,2.8834,4826,,
+North PAC,"Oracle (residual-ranked, non-deployable)",60.0,3.0998,5265,,
+North PAC,"Oracle (residual-ranked, non-deployable)",65.0028,3.3041,5704,,
+North PAC,"Oracle (residual-ranked, non-deployable)",70.0057,3.4988,6143,,
+North PAC,"Oracle (residual-ranked, non-deployable)",74.9972,3.6851,6581,,
+North PAC,"Oracle (residual-ranked, non-deployable)",80.0,3.8672,7020,,
+North PAC,"Oracle (residual-ranked, non-deployable)",85.0028,4.0462,7459,,
+North PAC,"Oracle (residual-ranked, non-deployable)",90.0057,4.2243,7898,,
+North PAC,"Oracle (residual-ranked, non-deployable)",94.9972,4.4078,8336,,
+North PAC,"Oracle (residual-ranked, non-deployable)",100.0,4.6259,8775,,
+North PAC,No gate (reference),100.0,4.6237,8811,,
+South PAC,I4 model-history deviation,0.0114,0.444,1,,
+South PAC,I4 model-history deviation,5.0142,1.4893,440,,
+South PAC,I4 model-history deviation,10.0285,1.7742,880,,
+South PAC,I4 model-history deviation,15.0199,2.0626,1318,,
+South PAC,I4 model-history deviation,20.0228,2.2607,1757,,
+South PAC,I4 model-history deviation,25.094,2.443,2202,,
+South PAC,I4 model-history deviation,30.0171,2.6216,2634,,
+South PAC,I4 model-history deviation,34.9972,2.8167,3071,,
+South PAC,I4 model-history deviation,40.0912,3.019,3518,,
+South PAC,I4 model-history deviation,45.0598,3.2142,3954,,
+South PAC,I4 model-history deviation,50.0741,3.3989,4394,,
+South PAC,I4 model-history deviation,54.9972,3.5842,4826,,
+South PAC,I4 model-history deviation,60.0114,3.7355,5266,,
+South PAC,I4 model-history deviation,65.1168,3.8874,5714,,
+South PAC,I4 model-history deviation,69.9943,4.0365,6142,,
+South PAC,I4 model-history deviation,75.0313,4.1803,6584,,
+South PAC,I4 model-history deviation,80.057,4.3185,7025,,
+South PAC,I4 model-history deviation,85.0028,4.442,7459,,
+South PAC,I4 model-history deviation,89.9943,4.5841,7897,,
+South PAC,I4 model-history deviation,94.9972,4.7371,8336,,
+South PAC,I4 model-history deviation,100.0,4.8089,8775,,
+South PAC,Feature-space Mahalanobis distance,0.0114,3.7795,1,,
+South PAC,Feature-space Mahalanobis distance,5.0028,4.3737,439,,
+South PAC,Feature-space Mahalanobis distance,10.0057,4.5998,878,,
+South PAC,Feature-space Mahalanobis distance,15.0085,4.7668,1317,,
+South PAC,Feature-space Mahalanobis distance,20.0,4.8394,1755,,
+South PAC,Feature-space Mahalanobis distance,25.0028,4.8798,2194,,
+South PAC,Feature-space Mahalanobis distance,30.0057,4.8939,2633,,
+South PAC,Feature-space Mahalanobis distance,34.9972,4.9378,3071,,
+South PAC,Feature-space Mahalanobis distance,40.0,4.9653,3510,,
+South PAC,Feature-space Mahalanobis distance,45.0028,4.954,3949,,
+South PAC,Feature-space Mahalanobis distance,50.0057,4.9555,4388,,
+South PAC,Feature-space Mahalanobis distance,54.9972,4.9478,4826,,
+South PAC,Feature-space Mahalanobis distance,60.0,4.9533,5265,,
+South PAC,Feature-space Mahalanobis distance,65.0028,4.9628,5704,,
+South PAC,Feature-space Mahalanobis distance,69.9943,4.9582,6142,,
+South PAC,Feature-space Mahalanobis distance,74.9972,4.9369,6581,,
+South PAC,Feature-space Mahalanobis distance,80.0,4.9167,7020,,
+South PAC,Feature-space Mahalanobis distance,84.9915,4.9109,7458,,
+South PAC,Feature-space Mahalanobis distance,89.9943,4.8861,7897,,
+South PAC,Feature-space Mahalanobis distance,94.9972,4.8562,8336,,
+South PAC,Feature-space Mahalanobis distance,100.0,4.8089,8775,,
+South PAC,Random withholding (equal coverage),5.0028,4.7942,439,4.6533,4.9385
+South PAC,Random withholding (equal coverage),10.0057,4.8079,878,4.687,4.9169
+South PAC,Random withholding (equal coverage),14.9972,4.8023,1316,4.7094,4.8995
+South PAC,Random withholding (equal coverage),20.0,4.8116,1755,4.7402,4.8722
+South PAC,Random withholding (equal coverage),25.0028,4.8007,2194,4.7297,4.8825
+South PAC,Random withholding (equal coverage),30.0057,4.8067,2633,4.7485,4.8651
+South PAC,Random withholding (equal coverage),34.9972,4.8068,3071,4.7546,4.8565
+South PAC,Random withholding (equal coverage),40.0,4.8016,3510,4.7581,4.8561
+South PAC,Random withholding (equal coverage),45.0028,4.8024,3949,4.7688,4.8462
+South PAC,Random withholding (equal coverage),50.0057,4.8073,4388,4.7809,4.8362
+South PAC,Random withholding (equal coverage),54.9972,4.8082,4826,4.7741,4.8424
+South PAC,Random withholding (equal coverage),60.0,4.8072,5265,4.7683,4.8368
+South PAC,Random withholding (equal coverage),65.0028,4.8045,5704,4.7713,4.8376
+South PAC,Random withholding (equal coverage),70.0057,4.8068,6143,4.7854,4.8297
+South PAC,Random withholding (equal coverage),74.9972,4.8091,6581,4.7841,4.8333
+South PAC,Random withholding (equal coverage),80.0,4.8102,7020,4.7904,4.8341
+South PAC,Random withholding (equal coverage),85.0028,4.8096,7459,4.7944,4.8258
+South PAC,Random withholding (equal coverage),90.0057,4.8086,7898,4.7939,4.8211
+South PAC,Random withholding (equal coverage),94.9972,4.8091,8336,4.802,4.8191
+South PAC,Random withholding (equal coverage),100.0,4.8089,8775,4.8089,4.8089
+South PAC,"Oracle (residual-ranked, non-deployable)",5.0028,0.378,439,,
+South PAC,"Oracle (residual-ranked, non-deployable)",10.0057,0.7306,878,,
+South PAC,"Oracle (residual-ranked, non-deployable)",14.9972,1.0725,1316,,
+South PAC,"Oracle (residual-ranked, non-deployable)",20.0,1.3952,1755,,
+South PAC,"Oracle (residual-ranked, non-deployable)",25.0028,1.6757,2194,,
+South PAC,"Oracle (residual-ranked, non-deployable)",30.0057,1.9322,2633,,
+South PAC,"Oracle (residual-ranked, non-deployable)",34.9972,2.179,3071,,
+South PAC,"Oracle (residual-ranked, non-deployable)",40.0,2.4209,3510,,
+South PAC,"Oracle (residual-ranked, non-deployable)",45.0028,2.6531,3949,,
+South PAC,"Oracle (residual-ranked, non-deployable)",50.0057,2.876,4388,,
+South PAC,"Oracle (residual-ranked, non-deployable)",54.9972,3.087,4826,,
+South PAC,"Oracle (residual-ranked, non-deployable)",60.0,3.2876,5265,,
+South PAC,"Oracle (residual-ranked, non-deployable)",65.0028,3.4808,5704,,
+South PAC,"Oracle (residual-ranked, non-deployable)",70.0057,3.6681,6143,,
+South PAC,"Oracle (residual-ranked, non-deployable)",74.9972,3.8495,6581,,
+South PAC,"Oracle (residual-ranked, non-deployable)",80.0,4.0285,7020,,
+South PAC,"Oracle (residual-ranked, non-deployable)",85.0028,4.2077,7459,,
+South PAC,"Oracle (residual-ranked, non-deployable)",90.0057,4.3904,7898,,
+South PAC,"Oracle (residual-ranked, non-deployable)",94.9972,4.5829,8336,,
+South PAC,"Oracle (residual-ranked, non-deployable)",100.0,4.8089,8775,,
+South PAC,No gate (reference),100.0,4.8069,8811,,
+No.2 chlorine,I4 model-history deviation,0.0114,0.2844,1,,
+No.2 chlorine,I4 model-history deviation,5.0256,2.4682,441,,
+No.2 chlorine,I4 model-history deviation,10.0057,2.6462,878,,
+No.2 chlorine,I4 model-history deviation,15.0313,3.0759,1319,,
+No.2 chlorine,I4 model-history deviation,20.0,3.4865,1755,,
+No.2 chlorine,I4 model-history deviation,25.0142,3.8261,2195,,
+No.2 chlorine,I4 model-history deviation,30.0057,4.3085,2633,,
+No.2 chlorine,I4 model-history deviation,35.0085,4.8222,3072,,
+No.2 chlorine,I4 model-history deviation,40.0342,5.4062,3513,,
+No.2 chlorine,I4 model-history deviation,45.0142,6.0341,3950,,
+No.2 chlorine,I4 model-history deviation,50.0057,6.6062,4388,,
+No.2 chlorine,I4 model-history deviation,55.0085,7.1877,4827,,
+No.2 chlorine,I4 model-history deviation,60.0,7.7348,5265,,
+No.2 chlorine,I4 model-history deviation,65.0142,8.358,5705,,
+No.2 chlorine,I4 model-history deviation,70.0285,9.03,6145,,
+No.2 chlorine,I4 model-history deviation,74.9972,9.5872,6581,,
+No.2 chlorine,I4 model-history deviation,80.0,10.1192,7020,,
+No.2 chlorine,I4 model-history deviation,84.9915,10.7685,7458,,
+No.2 chlorine,I4 model-history deviation,89.9943,11.21,7897,,
+No.2 chlorine,I4 model-history deviation,94.9972,11.6736,8336,,
+No.2 chlorine,I4 model-history deviation,100.0,12.5113,8775,,
+No.2 chlorine,Feature-space Mahalanobis distance,0.0114,29.056,1,,
+No.2 chlorine,Feature-space Mahalanobis distance,5.0028,12.1449,439,,
+No.2 chlorine,Feature-space Mahalanobis distance,10.0057,11.9225,878,,
+No.2 chlorine,Feature-space Mahalanobis distance,15.0085,12.1493,1317,,
+No.2 chlorine,Feature-space Mahalanobis distance,20.0,12.2906,1755,,
+No.2 chlorine,Feature-space Mahalanobis distance,25.0028,12.3832,2194,,
+No.2 chlorine,Feature-space Mahalanobis distance,30.0057,12.3512,2633,,
+No.2 chlorine,Feature-space Mahalanobis distance,34.9972,12.3414,3071,,
+No.2 chlorine,Feature-space Mahalanobis distance,40.0,12.3389,3510,,
+No.2 chlorine,Feature-space Mahalanobis distance,45.0028,12.3229,3949,,
+No.2 chlorine,Feature-space Mahalanobis distance,50.0057,12.292,4388,,
+No.2 chlorine,Feature-space Mahalanobis distance,54.9972,12.2585,4826,,
+No.2 chlorine,Feature-space Mahalanobis distance,60.0,12.2504,5265,,
+No.2 chlorine,Feature-space Mahalanobis distance,65.0028,12.2358,5704,,
+No.2 chlorine,Feature-space Mahalanobis distance,69.9943,12.1899,6142,,
+No.2 chlorine,Feature-space Mahalanobis distance,74.9972,12.1455,6581,,
+No.2 chlorine,Feature-space Mahalanobis distance,80.0,12.1576,7020,,
+No.2 chlorine,Feature-space Mahalanobis distance,84.9915,12.1425,7458,,
+No.2 chlorine,Feature-space Mahalanobis distance,89.9943,12.1412,7897,,
+No.2 chlorine,Feature-space Mahalanobis distance,94.9972,12.1969,8336,,
+No.2 chlorine,Feature-space Mahalanobis distance,100.0,12.5113,8775,,
+No.2 chlorine,Random withholding (equal coverage),5.0028,12.6592,439,11.9407,13.3776
+No.2 chlorine,Random withholding (equal coverage),10.0057,12.5041,878,12.0321,12.9611
+No.2 chlorine,Random withholding (equal coverage),14.9972,12.5146,1316,12.1751,12.8211
+No.2 chlorine,Random withholding (equal coverage),20.0,12.4929,1755,12.2441,12.7743
+No.2 chlorine,Random withholding (equal coverage),25.0028,12.4913,2194,12.2452,12.7567
+No.2 chlorine,Random withholding (equal coverage),30.0057,12.5086,2633,12.2927,12.7123
+No.2 chlorine,Random withholding (equal coverage),34.9972,12.4986,3071,12.3184,12.7037
+No.2 chlorine,Random withholding (equal coverage),40.0,12.5159,3510,12.3395,12.6841
+No.2 chlorine,Random withholding (equal coverage),45.0028,12.5078,3949,12.405,12.6612
+No.2 chlorine,Random withholding (equal coverage),50.0057,12.5169,4388,12.362,12.6982
+No.2 chlorine,Random withholding (equal coverage),54.9972,12.5145,4826,12.3778,12.6682
+No.2 chlorine,Random withholding (equal coverage),60.0,12.5024,5265,12.3647,12.6367
+No.2 chlorine,Random withholding (equal coverage),65.0028,12.5115,5704,12.3952,12.6342
+No.2 chlorine,Random withholding (equal coverage),70.0057,12.5164,6143,12.417,12.6214
+No.2 chlorine,Random withholding (equal coverage),74.9972,12.5184,6581,12.4373,12.597
+No.2 chlorine,Random withholding (equal coverage),80.0,12.513,7020,12.4291,12.6128
+No.2 chlorine,Random withholding (equal coverage),85.0028,12.5116,7459,12.4491,12.5787
+No.2 chlorine,Random withholding (equal coverage),90.0057,12.5076,7898,12.4489,12.5547
+No.2 chlorine,Random withholding (equal coverage),94.9972,12.5128,8336,12.4758,12.5552
+No.2 chlorine,Random withholding (equal coverage),100.0,12.5113,8775,12.5113,12.5113
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",5.0028,0.4294,439,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",10.0057,0.8349,878,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",14.9972,1.2631,1316,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",20.0,1.7258,1755,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",25.0028,2.214,2194,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",30.0057,2.7126,2633,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",34.9972,3.2516,3071,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",40.0,3.8355,3510,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",45.0028,4.4456,3949,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",50.0057,5.0661,4388,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",54.9972,5.684,4826,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",60.0,6.3092,5265,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",65.0028,6.9462,5704,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",70.0057,7.608,6143,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",74.9972,8.3063,6581,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",80.0,9.0369,7020,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",85.0028,9.8051,7459,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",90.0057,10.6022,7898,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",94.9972,11.4474,8336,,
+No.2 chlorine,"Oracle (residual-ranked, non-deployable)",100.0,12.5113,8775,,
+No.2 chlorine,No gate (reference),100.0,12.5051,8811,,
+No.3 chlorine,I4 model-history deviation,0.0342,0.7861,3,,
+No.3 chlorine,I4 model-history deviation,5.0142,0.9865,440,,
+No.3 chlorine,I4 model-history deviation,10.0399,1.0831,881,,
+No.3 chlorine,I4 model-history deviation,15.0769,1.1899,1323,,
+No.3 chlorine,I4 model-history deviation,20.0,1.3409,1755,,
+No.3 chlorine,I4 model-history deviation,25.0598,1.5203,2199,,
+No.3 chlorine,I4 model-history deviation,30.0285,1.6811,2635,,
+No.3 chlorine,I4 model-history deviation,35.0199,1.8445,3073,,
+No.3 chlorine,I4 model-history deviation,40.0342,2.0088,3513,,
+No.3 chlorine,I4 model-history deviation,45.0028,2.1956,3949,,
+No.3 chlorine,I4 model-history deviation,50.0399,2.3755,4391,,
+No.3 chlorine,I4 model-history deviation,55.1111,2.5613,4836,,
+No.3 chlorine,I4 model-history deviation,60.057,2.7196,5270,,
+No.3 chlorine,I4 model-history deviation,65.0142,2.8838,5705,,
+No.3 chlorine,I4 model-history deviation,70.0171,3.0459,6144,,
+No.3 chlorine,I4 model-history deviation,75.0997,3.2164,6590,,
+No.3 chlorine,I4 model-history deviation,80.0798,3.3636,7027,,
+No.3 chlorine,I4 model-history deviation,85.0028,3.5037,7459,,
+No.3 chlorine,I4 model-history deviation,90.0171,3.6478,7899,,
+No.3 chlorine,I4 model-history deviation,94.9972,3.7788,8336,,
+No.3 chlorine,I4 model-history deviation,100.0,3.8071,8775,,
+No.3 chlorine,Feature-space Mahalanobis distance,0.0114,1.4805,1,,
+No.3 chlorine,Feature-space Mahalanobis distance,5.0028,3.4267,439,,
+No.3 chlorine,Feature-space Mahalanobis distance,10.0057,3.5817,878,,
+No.3 chlorine,Feature-space Mahalanobis distance,15.0085,3.7033,1317,,
+No.3 chlorine,Feature-space Mahalanobis distance,20.0,3.7754,1755,,
+No.3 chlorine,Feature-space Mahalanobis distance,25.0028,3.8229,2194,,
+No.3 chlorine,Feature-space Mahalanobis distance,30.0057,3.8448,2633,,
+No.3 chlorine,Feature-space Mahalanobis distance,34.9972,3.88,3071,,
+No.3 chlorine,Feature-space Mahalanobis distance,40.0,3.9097,3510,,
+No.3 chlorine,Feature-space Mahalanobis distance,45.0028,3.9095,3949,,
+No.3 chlorine,Feature-space Mahalanobis distance,50.0057,3.9143,4388,,
+No.3 chlorine,Feature-space Mahalanobis distance,54.9972,3.9134,4826,,
+No.3 chlorine,Feature-space Mahalanobis distance,60.0,3.9192,5265,,
+No.3 chlorine,Feature-space Mahalanobis distance,65.0028,3.9372,5704,,
+No.3 chlorine,Feature-space Mahalanobis distance,69.9943,3.9432,6142,,
+No.3 chlorine,Feature-space Mahalanobis distance,74.9972,3.9359,6581,,
+No.3 chlorine,Feature-space Mahalanobis distance,80.0,3.9217,7020,,
+No.3 chlorine,Feature-space Mahalanobis distance,84.9915,3.9265,7458,,
+No.3 chlorine,Feature-space Mahalanobis distance,89.9943,3.9006,7897,,
+No.3 chlorine,Feature-space Mahalanobis distance,94.9972,3.8691,8336,,
+No.3 chlorine,Feature-space Mahalanobis distance,100.0,3.8071,8775,,
+No.3 chlorine,Random withholding (equal coverage),5.0028,3.794,439,3.6503,3.9324
+No.3 chlorine,Random withholding (equal coverage),10.0057,3.7943,878,3.7072,3.8797
+No.3 chlorine,Random withholding (equal coverage),14.9972,3.7923,1316,3.7021,3.8658
+No.3 chlorine,Random withholding (equal coverage),20.0,3.807,1755,3.7425,3.8672
+No.3 chlorine,Random withholding (equal coverage),25.0028,3.8021,2194,3.7489,3.8841
+No.3 chlorine,Random withholding (equal coverage),30.0057,3.8026,2633,3.7277,3.8566
+No.3 chlorine,Random withholding (equal coverage),34.9972,3.8106,3071,3.7604,3.8565
+No.3 chlorine,Random withholding (equal coverage),40.0,3.8048,3510,3.7658,3.8472
+No.3 chlorine,Random withholding (equal coverage),45.0028,3.8047,3949,3.7733,3.8438
+No.3 chlorine,Random withholding (equal coverage),50.0057,3.8025,4388,3.7781,3.8345
+No.3 chlorine,Random withholding (equal coverage),54.9972,3.8074,4826,3.7755,3.8389
+No.3 chlorine,Random withholding (equal coverage),60.0,3.8071,5265,3.7784,3.8356
+No.3 chlorine,Random withholding (equal coverage),65.0028,3.8036,5704,3.7771,3.8318
+No.3 chlorine,Random withholding (equal coverage),70.0057,3.8061,6143,3.779,3.8284
+No.3 chlorine,Random withholding (equal coverage),74.9972,3.8087,6581,3.7859,3.834
+No.3 chlorine,Random withholding (equal coverage),80.0,3.8071,7020,3.7885,3.8258
+No.3 chlorine,Random withholding (equal coverage),85.0028,3.8085,7459,3.7921,3.8254
+No.3 chlorine,Random withholding (equal coverage),90.0057,3.8076,7898,3.7983,3.8173
+No.3 chlorine,Random withholding (equal coverage),94.9972,3.8077,8336,3.7983,3.8171
+No.3 chlorine,Random withholding (equal coverage),100.0,3.8071,8775,3.8071,3.8071
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",5.0028,0.2241,439,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",10.0057,0.435,878,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",14.9972,0.6323,1316,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",20.0,0.8176,1755,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",25.0028,1.0042,2194,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",30.0057,1.195,2633,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",34.9972,1.3869,3071,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",40.0,1.5727,3510,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",45.0028,1.7571,3949,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",50.0057,1.9451,4388,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",54.9972,2.1351,4826,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",60.0,2.3264,5265,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",65.0028,2.5146,5704,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",70.0057,2.6982,6143,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",74.9972,2.8801,6581,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",80.0,3.0591,7020,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",85.0028,3.2351,7459,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",90.0057,3.4086,7898,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",94.9972,3.5852,8336,,
+No.3 chlorine,"Oracle (residual-ranked, non-deployable)",100.0,3.8071,8775,,
+No.3 chlorine,No gate (reference),100.0,3.8099,8811,,

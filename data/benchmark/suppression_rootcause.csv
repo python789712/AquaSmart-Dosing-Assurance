@@ -1,0 +1,9 @@
+﻿category,violations,share_percent
+non_dosing_unit,110,61.11
+other_dosing_value,31,17.22
+derived_aggregate,13,7.22
+rounding_of_authorised,10,5.56
+approximation_of_authorised,9,5.0
+channel_binding_error,5,2.78
+envelope_bound,1,0.56
+response_action,1,0.56

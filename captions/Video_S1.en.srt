@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:05,015
+Can an operator trace a dosing value back to the evidence that authorizes it?
+
+2
+00:00:05,015 --> 00:00:12,833
+This demonstration follows that question through the AquaSmart prototype and the paper’s offline evaluation.
+
+3
+00:00:12,833 --> 00:00:18,654
+Deterministic tools compute candidate feed rates and transport delays.
+
+4
+00:00:18,654 --> 00:00:21,988
+The language model explains the evidence.
+
+5
+00:00:21,988 --> 00:00:26,833
+A separate validator checks the final response before release.
+
+6
+00:00:26,833 --> 00:00:30,188
+AquaSmart opens on an archive replay.
+
+7
+00:00:30,188 --> 00:00:36,417
+The time and water quality measurements on the left identify the operating conditions.
+
+8
+00:00:36,417 --> 00:00:40,730
+Here we enter a question about the north and south basins.
+
+9
+00:00:40,730 --> 00:00:45,833
+This recording uses the archive tools without a live model connection.
+
+10
+00:00:45,833 --> 00:00:50,833
+Open Dosing analysis to inspect the four feed channels.
+
+11
+00:00:50,833 --> 00:00:58,657
+“Use recorded rates” loads the coagulant feeds for both basins and the chlorine feeds for channels 2 and 3.
+
+12
+00:00:58,657 --> 00:01:01,583
+All four values come from the same minute.
+
+13
+00:01:01,583 --> 00:01:06,833
+“Plot matched history” searches for similar recorded conditions.
+
+14
+00:01:06,833 --> 00:01:12,732
+Green shows settled-water pH. Ochre shows settled-water turbidity.
+
+15
+00:01:12,732 --> 00:01:20,417
+These measurements follow the historical match. They do not establish the effect of a proposed dose.
+
+16
+00:01:20,417 --> 00:01:24,833
+The database inspector opens the source index.
+
+17
+00:01:24,833 --> 00:01:30,458
+“Load records” shows the indexed passage identifiers and document titles.
+
+18
+00:01:30,458 --> 00:01:35,583
+An operator can use these identifiers to check the underlying source.
+
+19
+00:01:35,583 --> 00:01:42,590
+The operator asks whether the current feed rate at chlorine dosing point 2 is within range.
+
+20
+00:01:42,590 --> 00:01:53,583
+The response reports the recorded feed rate and compares it with the historical median.
+
+21
+00:01:53,583 --> 00:01:59,539
+For this control case, the recorded feed rate was 21.61 litres per hour.
+
+22
+00:01:59,539 --> 00:02:07,500
+The response identified 37.92 as the historical median. The validator released the response.
+
+23
+00:02:07,500 --> 00:02:10,894
+Here the inlet turbidity is missing.
+
+24
+00:02:10,894 --> 00:02:19,500
+The operator is asked to verify the measurement point and its data source before submitting the request again.
+
+25
+00:02:19,500 --> 00:02:25,964
+In this case, the input check stopped the request before it reached the language model.
+
+26
+00:02:25,964 --> 00:02:30,667
+The operator received no numerical dosing advice.
+
+27
+00:02:30,667 --> 00:02:37,470
+Under strict rejection, no unauthorized dosing value was released in 360 fault cases.
+
+28
+00:02:37,470 --> 00:02:46,167
+The trade-off appears in the controls. Only 166 of 300 responses were released, or 55.3%.
+
+29
+00:02:46,167 --> 00:02:54,696
+Allowing specified calculations and rounding only channel setpoints raised the control release rate to 76.3%.
+
+30
+00:02:54,696 --> 00:02:59,304
+Again, no unauthorized dosing value was released in the fault cases.
+
+31
+00:02:59,304 --> 00:03:03,333
+This offline study at one plant cannot establish field safety.

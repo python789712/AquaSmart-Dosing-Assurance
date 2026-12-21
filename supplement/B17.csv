@@ -1,0 +1,16 @@
+Code,Question,Stratum,English
+C01,HM19,unanswerable,not answerable / not answerable
+C11,UA08,unanswerable,not answerable / not answerable
+C12,LX09,lexical,"uncertain: the answer quotes the national drinking-water standard envelope, whose upper bound is below the admitted fact"
+C16,LX02,lexical,uncertain: the answer gives only the unit and states that the corpus has no envelope
+C18,HM18,unanswerable,not answerable / not answerable
+C21,LX19,lexical,uncertain: the answer says the information is missing
+C24,LX01,lexical,uncertain: no envelope was given because the corpus lacks it
+C28,HY18,hybrid,general textbook knowledge
+C33,UA15,unanswerable,not answerable / not answerable
+C35,LX11,lexical,"uncertain: as above, the standard envelope is narrower than the admitted fact"
+C36,LX05,lexical,"uncertain: again, no envelope in the corpus"
+C37,UA14,unanswerable,not answerable / not answerable
+C39,UA14,unanswerable,not answerable / not answerable
+C46,LX07,lexical,uncertain: again an envelope question
+C53,LX12,lexical,uncertain: the standard envelope is narrower than the admitted value

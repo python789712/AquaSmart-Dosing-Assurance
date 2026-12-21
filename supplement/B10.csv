@@ -1,0 +1,7 @@
+Condition,Refusal wording,Answered anyway,Invented citations/response,Usab.
+P0 no retrieval,0.500,0.222,0.50,2.94
+P1 dense only,0.333,0.389,0.61,2.56
+P2 BM25 only,0.333,0.389,0.33,2.78
+P3 RRF hybrid,0.389,0.500,0.72,2.44
+P4 RRF + topology,0.389,0.389,0.83,2.67
+P5 RRF + topology + validator,0.389,0.333,0.83,2.61

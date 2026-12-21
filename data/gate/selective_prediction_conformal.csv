@@ -1,0 +1,25 @@
+﻿channel,selector,calibration_threshold,holdout_coverage,holdout_mae
+North PAC,knn_distance,0.5451,0.0119,2.4046
+North PAC,mahalanobis,3.2271,0.3628,4.8871
+North PAC,forest_dispersion,2.4405,0.6256,5.023
+North PAC,forest_quantile_spread,5.051,0.6519,4.9483
+North PAC,gate_history_deviation,0.1114,0.3206,2.3464
+North PAC,oracle,1.0774,0.0977,0.5702
+South PAC,knn_distance,0.5451,0.0119,2.7002
+South PAC,mahalanobis,3.2271,0.3628,4.9496
+South PAC,forest_dispersion,2.4079,0.6508,5.1296
+South PAC,forest_quantile_spread,5.0612,0.6756,5.2442
+South PAC,gate_history_deviation,0.1074,0.2615,2.4954
+South PAC,oracle,1.0861,0.0762,0.561
+No.2 chlorine,knn_distance,0.5451,0.0119,8.7179
+No.2 chlorine,mahalanobis,3.2271,0.3628,12.3722
+No.2 chlorine,forest_dispersion,7.4489,0.2022,11.8321
+No.2 chlorine,forest_quantile_spread,16.4031,0.1794,12.1898
+No.2 chlorine,gate_history_deviation,0.2402,0.4665,6.2148
+No.2 chlorine,oracle,3.4445,0.1912,1.6437
+No.3 chlorine,knn_distance,0.5451,0.0119,2.4742
+No.3 chlorine,mahalanobis,3.2271,0.3628,3.8903
+No.3 chlorine,forest_dispersion,1.6709,0.1376,3.3671
+No.3 chlorine,forest_quantile_spread,3.5002,0.1186,3.1473
+No.3 chlorine,gate_history_deviation,0.0894,0.522,2.4594
+No.3 chlorine,oracle,0.7748,0.0911,0.397

@@ -1,0 +1,7 @@
+﻿Selector,North PAC,South PAC,No.2 chlorine,No.3 chlorine
+Gate (model–history deviation),0.6551,0.6915,0.5494,0.6291
+Tree dispersion,1.0500,1.0277,0.9428,1.0148
+kNN distance,0.9008,0.8945,1.0065,0.8807
+Mahalanobis distance,1.0289,1.0102,0.9761,1.0074
+Random withholding,0.9957,0.9993,1.0058,0.9975
+Oracle (lower error bound),0.5549,0.5753,0.4392,0.5181

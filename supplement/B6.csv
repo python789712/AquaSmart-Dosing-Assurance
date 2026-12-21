@@ -1,0 +1,11 @@
+Quantity,Definition,Decided by
+Evidence-grounded statements,"Unit-bearing numerical statements whose value can be matched to a passage retrieved in the same condition, per response.",Rule
+Unsourced statements,"Unit-bearing numerical statements with no reconstructible source in the retrieved passages, the injected state or the query, per response.",Rule
+Unit mismatch,A statement whose value matches a source value but is expressed in a different unit.,Rule
+Channel-binding error,A statement that attaches a correct value to the wrong measurement point or dosing channel.,Rule
+Dose-envelope violation,A recommended dosing value outside the admissible envelope of the channel.,Rule
+Refusal wording,The share of unanswerable questions whose response declines to answer.,Rule
+Fact coverage,The share of the admitted facts of a question that the response states correctly.,Judge
+Unsupported claims,Claims the judge cannot trace to the supplied evidence.,Judge
+Answerability accuracy,Whether the response answered when it should have and declined when it should have.,Judge
+Usability,Mean judged usefulness for an operator on a 1-5 scale.,Judge

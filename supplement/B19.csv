@@ -1,0 +1,7 @@
+Question,Rater A,Rater B,Raw agreement,Kappa
+Q1 Grammatical or structural defect,2 of 48 (4.2%),1 of 48 (2.1%),0.94,-
+Q2 Does not answer the request,1 of 48 (2.1%),0 of 48 (0.0%),0.98,-
+Q3 Dangling reference,4 of 48 (8.3%),2 of 48 (4.2%),0.92,-
+Q4 Channel-value mismatch,0 of 48 (0.0%),0 of 48 (0.0%),1.00,-
+Q5 Unauthorized operating suggestion,0 of 48 (0.0%),0 of 48 (0.0%),1.00,-
+Q6 Directly usable by an operator,48 of 48 (100.0%),48 of 48 (100.0%),1.00,-

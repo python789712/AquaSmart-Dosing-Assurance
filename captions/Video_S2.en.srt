@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:08,306
+How does inlet flow change over one hour, and what PAC feed rates does the model estimate at the end of that hour?
+
+2
+00:00:08,306 --> 00:00:11,500
+Both views use the same archive.
+
+3
+00:00:11,500 --> 00:00:18,167
+In the conversation view, the operator selects the one-hour inlet flow question.
+
+4
+00:00:18,167 --> 00:00:25,381
+The response lists the snapshot, identifies the archive window and plots the eight returned points.
+
+5
+00:00:25,381 --> 00:00:30,250
+The horizontal axis shows the time of each observation.
+
+6
+00:00:30,250 --> 00:00:35,447
+The final response describes a decline across the last two intervals.
+
+7
+00:00:35,447 --> 00:00:41,750
+It lists possible causes as hypotheses for the operator to check against plant records.
+
+8
+00:00:41,750 --> 00:00:46,563
+The line joins eight points from the system’s five-minute aggregation.
+
+9
+00:00:46,563 --> 00:00:51,545
+The displayed series rises early, then ends below its starting value.
+
+10
+00:00:51,545 --> 00:00:57,667
+The last point is about 5,423 cubic metres per hour.
+
+11
+00:00:57,667 --> 00:01:04,333
+The second question asks for separate PAC candidates for the north and south basins.
+
+12
+00:01:04,333 --> 00:01:18,000
+For the same archive minute, the assistant displays the water quality snapshot,
+then a process diagram linking both basins to the prediction model and archive evidence.
+
+13
+00:01:18,000 --> 00:01:25,250
+The table compares predicted and recorded feed rates for all four channels. It also shows intervals for PAC.
+
+14
+00:01:25,250 --> 00:01:29,936
+The response compares other records in the archive and notes their spread.
+
+15
+00:01:29,936 --> 00:01:36,250
+Its final recommendation also allows for holding the current feed and monitoring the plant.
+
+16
+00:01:36,250 --> 00:01:45,666
+The north basin candidate is 29.84 litres per hour. The south basin candidate is 29.57.
+
+17
+00:01:45,666 --> 00:01:51,417
+Both match the local calculation and are above their respective recorded feed rates.
+
+18
+00:01:51,417 --> 00:01:57,247
+The online answer also describes holding and monitoring as a defensible option.
+
+19
+00:01:57,247 --> 00:02:05,500
+These are model candidates for operator review. A formal release decision is a separate step in the assurance framework.

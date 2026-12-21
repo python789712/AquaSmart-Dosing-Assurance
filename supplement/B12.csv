@@ -1,0 +1,58 @@
+ID,Document,Class,Year,Topic,Pages,DOI
+D001,A review on disinfection methods for inactivation of waterborne viruses,OA,2022,Chlorination,19,10.3389/fmicb.2022.991856
+D002,"Biological Stability of Drinking Water: Controlling Factors, Methods, and Challenges",OA,2016,Chlorination,24,10.3389/fmicb.2016.00045
+D004,Calibration and comparison of chlorine decay models for a test water distribution system,OA,2000,Chlorination,9,10.1016/s0043-1354(99)00413-3
+D005,Disinfection by-products (DBPs) in drinking water and predictive models for their occurrence: a review,OA,2004,Chlorination,44,10.1016/j.scitotenv.2003.05.001
+D007,Monitoring of Chlorine Concentration in Drinking Water Distribution Systems Using an Interval Estimator,OA,2007,Chlorination,18,10.2478/v10006-007-0019-y
+D008,NDMA Formation during Chlorination and Chloramination of Aqueous Diuron Solutions,OA,2008,Chlorination,24,10.1021/es072044e
+D009,principles and practices of drinking water chlorination a guide to s,WHO,-,Chlorination,73,-
+D010,Reduced Chlorine in Drinking Water Distribution Systems Impacts Bacterial Biodiversity in Biofilms,OA,2018,Chlorination,11,10.3389/fmicb.2018.02520
+D011,Survey of disinfection efficiency of small drinking water treatment plants: Challenges facing small water treatment plants in South Africa,OA,2009,Chlorination,10,10.4314/wsa.v35i4.76795
+D012,"Understanding, Monitoring, and Controlling Biofilm Growth in Drinking Water Distribution Systems",OA,2016,Chlorination,65,10.1021/acs.est.6b00835
+D014,Application of Organic Coagulants in Water and Wastewater Treatment,OA,2020,Coagulation,18,10.5772/intechopen.84556
+D015,Effectiveness of Local Waste Materials as Organic-Based Coagulant in Treating Water,OA,2019,Coagulation,7,10.1088/1757-899x/636/1/012007
+D016,Enhancement of Cryptosporidium Oocyst Removal by Coagulation and Sedimentation with Poly-Silicate Iron (PSI),OA,2006,Coagulation,14,10.1252/jcej.39.137
+D017,Evaluation of Chitosans as Coagulants—Flocculants to Improve Sand Filtration for Drinking Water Treatment,OA,2023,Coagulation,14,10.3390/ijms24021295
+D018,Improvement of extraction method of coagulation active components from Moringa oleifera seed,OA,1999,Coagulation,9,10.1016/s0043-1354(99)00046-9
+D019,Isolation and characterization of coagulant extracted from moringa oleifera seed by salt solution,OA,2001,Coagulation,10,10.1016/s0043-1354(00)00290-6
+D020,Optimizing Coagulation Process for Low to High Turbidity Waters Using Aluminum and Iron Salts,OA,2010,Coagulation,7,10.3844/ajessp.2010.442.448
+D021,Overlooked effect of ordinary inorganic ions on polyaluminum-chloride coagulation treatment,OA,2023,Coagulation,87,10.1016/j.watres.2023.119909
+D022,Review of Coagulation’s Rapid Mixing for NOM Removal,OA,2015,Coagulation,32,10.5171/2015.926518
+D023,Review on Chemical treatment of Industrial Waste Water,OA,2013,Coagulation,17,10.4314/jasem.v17i2.8
+D024,水处理中的混凝技术与混凝剂的研究,Plant,-,Coagulation,4,-
+D025,混凝反应的gt值,Plant,-,Coagulation,1,-
+D026,Automation and control of water treatment plant for defluoridation,OA,2016,Data-driven,6,10.19101/ijatee.2017.426002
+D027,Data to intelligence: The role of data-driven models in wastewater treatment,OA,2023,Data-driven,79,10.1016/j.eswa.2022.119453
+D028,Evaluation of Streaming Current Detector (SCD) and Charge Analyzing System (CAS) for automation of coagulant dosage determination,OA,2017,Dose prediction,7,10.4491/ksee.2017.39.4.201
+D029,Optimisation and Prediction of the Coagulant Dose for the Elimination of Organic Micropollutants Based on Turbidity,OA,2021,Dose prediction,17,10.15255/kui.2021.001
+D030,Optimum coagulant forecasting by modeling jar test experiments using ANNs,OA,2018,Dose prediction,8,10.5194/dwes-11-1-2018
+D031,全自动加药装置的常见故障及解决办法,Plant,-,Dosing equipment,4,-
+D032,a new approach to backwash initiation in membrane systems,Plant,-,Filtration,9,-
+D033,backwash sequence optimization of a pilot-scale ultrafiltration membrane system using data-driven modeling for parameter forecasting,Plant,-,Filtration,11,-
+D034,backwashing of granular media filters and membranes for water treatment a review,Plant,-,Filtration,25,-
+D035,high energy flocculation and air-and-water backwashing,Plant,-,Filtration,10,-
+D036,hydraulic backwashing for low-pressure membranes in drinking water treatmenta review,Plant,-,Filtration,19,-
+D037,online backwash optimization of membrane filtration for produced water treatment,Plant,-,Filtration,18,-
+D038,optimal control of physical backwash strategy - towards the enhancement of membrane filtration process performance,Plant,-,Filtration,37,-
+D039,水厂滤池自动反冲洗控制的优化研究,Plant,-,Filtration,3,-
+D040,自动反冲洗过滤器的改进与研究,Plant,-,Filtration,4,-
+D041,Development of an Optical Method to Monitor Nitrification in Drinking Water,OA,2021,Monitoring,18,10.3390/s21227525
+D042,Methods for collection and analysis of water samples,OA,1960,Monitoring,311,10.3133/wsp1454
+D043,Online total organic carbon (TOC) monitoring for water and wastewater treatment plants processes and operations optimization,OA,2017,Monitoring,8,10.5194/dwes-10-61-2017
+D044,sanitary inspection packages a supporting tool for the guidelines fo,WHO,-,Monitoring,226,-
+D045,Wireless sensor networks: A survey on monitoring water quality,OA,2017,Monitoring,9,10.1016/j.jart.2017.07.004
+D046,a field guide to improving small drinking water supplies water safet,WHO,-,Overview,102,-
+D047,Drinking Water Treatment and Challenges in Developing Countries,OA,2019,Overview,24,10.5772/intechopen.80780
+D048,water safety plan manual step by step risk management for drinking w,WHO,-,Overview,148,-
+D049,optimization of sewage sludge conditioning and pressure dewatering by statistical modeling,Plant,-,Residuals,14,-
+D050,optimization of sludge dewatering through pretreatment equipment selection and testing,Plant,-,Residuals,10,-
+D051,Recycling of Alum from Water Treatment Residue and Reuse It as a Flocculating Agent for Raw Water Treatment,OA,2018,Residuals,11,10.4236/gep.2018.612018
+D052,Microbial Communities Shaped by Treatment Processes in a Drinking Water Treatment Plant and Their Contribution and Threat to Drinking Water Safety,OA,2017,Sedimentation,16,10.3389/fmicb.2017.02465
+D053,Performance of the Tube Settler Clarification at Different Inclination Angles and Variable Flow Rate,OA,2018,Sedimentation,13,10.2478/mmce-2018-0004
+D054,Graph Neural Network-Based Anomaly Detection in Multivariate Time Series,OA,2021,Sensor anomaly,9,10.1609/aaai.v35i5.16523
+D055,Challenges in the Development of Soft Sensors for Bioprocesses: A Critical Review,OA,2021,Soft sensor,21,10.3389/fbioe.2021.722202
+D056,chemical safety of drinking water assessing priorities for risk mana,WHO,-,Standard,160,-
+D057,gb 5749-2022.生活饮用水卫生标准(ocr),Plant,-,Standard,12,-
+D058,guidelines for drinking water quality,WHO,-,Standard,647,-
+D059,guidelines for drinking water quality small water supplies,WHO,-,Standard,220,-
+D060,who guidelines for drinking water quality policies and procedures us,WHO,-,Standard,39,-

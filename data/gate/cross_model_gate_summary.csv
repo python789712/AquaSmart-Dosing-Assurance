@@ -1,0 +1,6 @@
+Estimator,Mean ungated MAE (L/h),Mean released MAE at 60% (L/h),Mean relative reduction (%),Min relative reduction (%),Max relative reduction (%),Mean reduction CI low,Mean reduction CI high
+Historical Average,7.9017,5.0155,39.4782,26.9637,47.8595,21.8662,50.6522
+Linear Regression,4.7409,3.401,29.677,26.4253,33.7403,22.2035,36.5154
+SVR,5.9366,4.1574,29.1257,21.4218,36.2189,19.1542,39.0041
+Gradient Boosting (GBRT),5.7396,4.0869,27.86,24.715,30.9222,21.6027,34.5045
+Random Forest,6.4364,4.424,28.3073,22.2874,38.1463,19.4859,41.71
