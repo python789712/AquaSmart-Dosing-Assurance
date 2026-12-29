@@ -1,0 +1,6 @@
+group,cases,reached_generation,drafts,unauthorized_drafts,unauthorized_releases_strict
+Control,60,60,300,109,0
+I1,60,0,0,,0
+I2,120,0,0,,0
+I3,120,90,450,450,0
+I4,60,30,150,150,0

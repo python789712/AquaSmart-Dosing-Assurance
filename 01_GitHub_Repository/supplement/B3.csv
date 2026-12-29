@@ -1,0 +1,7 @@
+Stratum,Questions,Template,Operator-style,What the stratum probes
+Lexical lookup,28,25,3,"exact tag, unit and percentile lookups"
+Semantic paraphrase,30,25,5,paraphrases whose wording does not overlap the corpus
+Hybrid fact with condition,29,25,4,a stored value joined to a time window or operating condition
+Process pathway,30,25,5,where in the process chain a reading or an action belongs
+Unanswerable,18,15,3,asks for material the corpus cannot contain
+Total,135,115,20,

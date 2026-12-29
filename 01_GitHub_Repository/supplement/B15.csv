@@ -1,0 +1,4 @@
+Quantity,n,Exact agreement,Kappa,PABAK
+Fact coverage,40,0.950,0.000,0.900
+Unsupported claims,46,1.000,-,1.000
+Usability,46,0.826,-0.081,0.652

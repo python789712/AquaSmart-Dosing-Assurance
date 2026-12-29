@@ -1,0 +1,9 @@
+split,predictor,channel,n,r2,mae,shift_in_training_sd,predicted_fraction_of_shift
+chronological,LR,North PAC,8811,0.545877,2.749714,1.280566,0.586449
+chronological,LR,South PAC,8811,0.546927,2.89247,1.294446,0.570491
+chronological,LR,No.2 chlorine,8811,0.212001,11.209586,0.396339,0.567844
+chronological,LR,No.3 chlorine,8811,0.842263,2.111984,0.690781,0.703268
+chronological,RF,North PAC,8811,-0.182883,4.623721,1.280566,0.177229
+chronological,RF,South PAC,8811,-0.084366,4.806896,1.294446,0.162918
+chronological,RF,No.2 chlorine,8811,-0.117105,12.505054,0.396339,0.494671
+chronological,RF,No.3 chlorine,8811,0.524603,3.809855,0.690781,0.11358

@@ -1,0 +1,5 @@
+channel,archive_coverage_pct,flagged_released,holdout_coverage_pct,released_mae,all_mae,rolling_mae
+North PAC,83.6,0,38.6,2.66,4.62,1.08
+South PAC,82.7,0,34.2,2.79,4.81,1.12
+No.2 chlorine,88.3,0,63.4,8.14,12.51,3.06
+No.3 chlorine,89.3,0,67.7,2.98,3.81,1.04

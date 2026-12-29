@@ -1,0 +1,7 @@
+Policy,Control releases of 300,Unauthorized control releases,Affected fault cases of 120,Basis for control releases
+Strict rejection,107,0,0,Section 5.5
+T1: rounding tolerance,108,0,30,Section 5.5
+T2: T1 plus exemption for non-L/h units,182,1,59,Section 5.5
+T3: T2 plus bounds and sums,188,4,59,Section 5.5
+Transformations: round any authorized value,,1,30,Total not stated in Section 5.5
+Transformations: round current feed rates only,168,0,0,Section 5.5

@@ -1,0 +1,141 @@
+{
+  "paper": "Sections 3.2 to 3.5 and 4.1 to 4.5, Tables 1 and 5",
+  "archive": {
+    "training": 35241,
+    "holdout": 8811,
+    "flagged": 588,
+    "minutes_per_record": 1,
+    "channel_order": [
+      "North PAC",
+      "South PAC",
+      "No. 2 chlorine",
+      "No. 3 chlorine"
+    ],
+    "input_count": 9,
+    "monitored_variables": 13,
+    "predictor_inputs": "Five influent variables and four sedimentation-basin pH readings"
+  },
+  "predictors": {
+    "Random forest": {
+      "n_estimators": 100,
+      "random_state": 42,
+      "multi_output": true
+    },
+    "Gradient boosting": {
+      "n_estimators": 100,
+      "random_state": 42,
+      "per_channel": true
+    },
+    "SVR": {
+      "kernel": "rbf",
+      "C": 10,
+      "epsilon": 0.1,
+      "standardize_inputs": true
+    },
+    "Linear regression": "Ordinary least squares",
+    "Historical mean": "Training mean per channel"
+  },
+  "replay": {
+    "bounds": {
+      "influent_turbidity_NTU": "[0,50]",
+      "influent_and_basin_pH": "[4,10]",
+      "influent_ammonia_nitrogen_mg_L": "[0,10]",
+      "influent_dissolved_oxygen_mg_L": "[0,15]",
+      "influent_flow_m3_h": "(0,10000]",
+      "feed_rate_per_channel_L_h": "[0,100]"
+    },
+    "maximum_gap_minutes": 15,
+    "rate_of_change": {
+      "history_minutes": 60,
+      "minimum_count": 30,
+      "sd_multiplier": 5
+    },
+    "stuck_sensor": {
+      "minutes": 30,
+      "sd_below": 1e-05,
+      "exempt": "Influent ammonia nitrogen"
+    },
+    "operating_mode": {
+      "minutes": 30,
+      "feed_rate_sd_below_Lh": 1e-05
+    },
+    "baseline": {
+      "method": "median",
+      "previous_minutes": 60,
+      "minimum_count": 10,
+      "include_current": false
+    },
+    "discrepancy_denominator_floor": 1e-09,
+    "training_quantile": 0.95,
+    "random_forest_thresholds_in_channel_order": [
+      0.1295,
+      0.12795,
+      0.36275,
+      0.10915
+    ],
+    "assumed_volume_m3": 12000,
+    "change_thresholds_Lh": [
+      1,
+      5,
+      20
+    ],
+    "eligible": 8775,
+    "retained_at_60_percent": 5265,
+    "bootstrap_replicates": 2000,
+    "block_minutes": 60,
+    "matched_coverage_reference": "Ungated MAE over all 8811 hold-out records",
+    "score_comparison": {
+      "calibration_records": 7048,
+      "quantile": 0.9,
+      "table": "B26"
+    }
+  },
+  "retrieval_ablation": {
+    "dense": "paraphrase-multilingual-MiniLM-L12-v2",
+    "sparse": "BM25 with Chinese word segmentation",
+    "rrf_constant": 60,
+    "passages_per_query": 5,
+    "ranking_depth": 10,
+    "topology": "B4",
+    "requested": "deepseek-chat",
+    "resolved": "deepseek-flash",
+    "temperature": 0.1,
+    "max_output_tokens": 4096,
+    "judge": "deepseek-v4-pro",
+    "operating_state": "One fixed record at 12:00 on 15 January 2026",
+    "scalar_relative_tolerance": 0.02,
+    "manifest_date": "2026-09-14",
+    "document_count": 57,
+    "passages": 11556,
+    "evidence_cards": 53,
+    "index_items": 11609,
+    "queries": 135,
+    "generated_conditions": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "masked_condition": "P5 derived from P4",
+    "scorable_queries": 129,
+    "complete_nonempty_lists": 77
+  },
+  "archived_responses": {
+    "requested": "deepseek-chat",
+    "resolved": null,
+    "date": "2026-06-29",
+    "relative_tolerance": 0.02
+  },
+  "release_benchmark": {
+    "model": "deepseek-flash",
+    "numeric_tolerance": "max(0.001 * abs(authorized_value), 1e-6)",
+    "settings": "data/benchmark/configuration.csv"
+  },
+  "original_software": {
+    "Python": "3.12.7",
+    "sklearn": "1.5.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2"
+  }
+}

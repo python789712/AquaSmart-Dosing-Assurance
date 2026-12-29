@@ -1,0 +1,11 @@
+test,unit,count,denominator
+Shared median across two channels,control responses with unauthorized values,86,109
+Attribution cases with a shared median,cases,28,30
+Additional ambiguous channel assignments,control responses,8,300
+Percentage values,non-feed-rate violations,106,110
+Exchange: source responses,strict releases,82,107
+Exchange: withheld,edited responses,417,417
+Exchange: released with 90-character rule,edited responses,186,417
+Parser: expected channel only,unambiguous reference values,4404,4461
+Parser: reverse ordering,remaining values,33,57
+Edited versions unchanged after refinement,historical audit versions,32,48

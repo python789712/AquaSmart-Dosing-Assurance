@@ -1,0 +1,7 @@
+Condition,Knowledge path,Role in the comparison
+P0  no retrieval,"No corpus passage is supplied. The model sees the injected state, the query and the global prompt template only.",Reference condition without retrieval
+P1  dense only,"Dense retrieval, top 5 chunks, cosine similarity over multilingual sentence embeddings.",Dense retrieval alone
+P2  BM25 only,"Sparse retrieval, top 5 chunks, BM25 over a tokenisation that applies word segmentation to Chinese text and a word split elsewhere.",Lexical retrieval alone
+P3  RRF hybrid,Two-way reciprocal rank fusion (RRF) of dense and BM25 rankings with k = 60. The top five passages are supplied without topology context.,P3 uses the same two rankings as the prototype. The prototype also supplies topology as context.
+P4  RRF + topology,"P3 with topology context. When a query entity can be located, a third ranking uses the smallest process-coordinate difference between query and passage entities. Otherwise fusion remains two-way.",Combined effect of topology on retrieval and context
+P5  RRF + topology + masking,"Mask unmatched numbers in the existing P4 response. Check the unit and value within 2% against the passages, operating state and query. The scalar check ignores the channel.",No new generation or judge score. The release validator in Section 3.5 is evaluated separately.

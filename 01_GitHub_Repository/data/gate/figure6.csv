@@ -1,0 +1,6 @@
+model,mean_reduction_pct,min_pct,max_pct
+Historical Average,39.5,26.9637,47.8595
+Linear Regression,29.7,26.4253,33.7403
+SVR,29.1,21.4218,36.2189
+Gradient Boosting (GBRT),27.9,24.715,30.9222
+Random Forest,28.3,22.2874,38.1463

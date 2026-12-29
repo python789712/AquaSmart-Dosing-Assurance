@@ -1,0 +1,13 @@
+Measure,Definition,Basis
+Grounded,Matched a retrieved passage. State and query matches are separate categories.,"Scalar parser, 129 queries"
+Unsourced,"No match to retrieved text, supplied state or query. Unit errors are counted separately.","Scalar parser, 129 queries"
+Fact coverage,Fraction of reference facts correctly stated.,"77 complete, nonempty lists in Table 7. Tables B8 and B9 also use nonempty partial lists."
+Answerability accuracy,Answered an answerable question or declined an unanswerable question.,"Judge, 129 queries"
+Usability,Usefulness to an operator on a scale of 1 to 5.,"Judge, 135 queries"
+Field-level acceptance,"Require matching units, the correct channel for dosing values and absolute error no greater than max(0.001 × |authorized value|, 0.000001).",Separate contrast using all 135 P4 responses
+Archive grounding,Match a reconstructed source for the channel within 2%.,"90 archived responses, Section 4.4"
+Precision@10,Fraction of the first ten passages with grade 1 or 2.,135 queries
+nDCG@10,Discount gains of 2^grade − 1 by log2(rank + 1). Divide by the ideal top-ten score from the pooled judgments. A zero ideal score gives zero.,135 queries
+Unauthorized release,A released response contains a dosing value disallowed by the evaluator. Any L/h value is disallowed in a fault response.,One outcome per control response. Each fault case counts at most once across its five drafts. A blocked case contributes zero unauthorized releases.
+Release rate,Number of released control responses divided by 300. The 191 responses with no unauthorized dosing value form a separate comparison group.,Section 5.5 and Fig. 8a
+Coverage in the replay,"Fraction of candidate setpoints retained on each channel. The comparison at 60% coverage retains 5,265 of the 8,775 eligible records.","Table 6 uses all 8,811 hold-out records for hold-out coverage. Figures 5 and 6 use eligible records for coverage."

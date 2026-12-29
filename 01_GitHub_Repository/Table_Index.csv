@@ -1,0 +1,40 @@
+table,section,caption,path,basis
+Part A,"4.4, 5.3",Archived responses by unit,supplement/Part_A.csv,Fig. 7a. Totals reported by unit. Residual categories follow by subtraction.
+B1,"4.4, 5.4",Corpus sources,supplement/B1.csv,Archived inventory of 57 documents.
+B2,"4.4, 5.4",Corpus topics,supplement/B2.csv,Document counts and pages by primary topic.
+B3,"4.4, 5.4",Retrieval queries,supplement/B3.csv,"135 queries, including 20 written by hand."
+B4,"3.4, 4.4, 5.4",Retrieval configurations,supplement/B4.csv,"In the ablation, P4 can add a third ranking. P5 reuses the P4 answers and performs no retrieval or generation."
+B5,"4.4, 5.4",Generation and judging,supplement/B5.csv,Table 5 and Section 4.4. The masked condition has no judge score.
+B6,"3.5, 4.3–4.5, 5.2–5.5",Scoring definitions,supplement/B6.csv,The retrieval parser and the release validator have different roles.
+B7,"4.4, 5.4",Retrieval and masking,supplement/B7.csv,"Table 7. Statement means are reported for 129 queries. Judge scores are recalculated from 77, 129 and 135 observations, respectively."
+B8,"4.4, 5.4",Fact coverage by query type,supplement/B8.csv,"All nonempty complete and partial lists. Sample sizes are 28, 26, 26 and 30."
+B9,"4.4, 5.4",Process-pathway queries,supplement/B9.csv,Coverage and usability on 30 queries per generated condition.
+B11,"4.4, 5.4",Scalar and field-level matching,supplement/B11.csv,"Section 5.4. The first breakdown covers 1,403 statements. The following comparisons reuse those statements."
+B12,"4.4, 5.4",Document inventory,supplement/B12.csv,"The 57 documents account for 11,556 passages. The 53 evidence cards are counted separately. OA denotes open access. Plant denotes a document supplied by the plant. Source texts are withheld."
+B13,"4.4, 5.4",Completed human ratings,supplement/B13.csv,"Original 54-item audit, including nine items from the earlier editing condition."
+B14,"4.4, 5.4",Rating distributions,supplement/B14.csv,Original blinded audit. Missing ratings are excluded.
+B15,"4.4, 5.4",Agreement between raters,supplement/B15.csv,Paired human ratings from the original audit.
+B16,"4.4, 5.4",Judge and human ratings,supplement/B16.csv,Original audit. Coverage and usability use items with a judge score and both human scores.
+B18,"4.5, 5.5",Omission policies,supplement/B18.csv,Section 5.5. The fault denominator is 600 drafts from 120 cases.
+B19,"4.5, 5.5",Blinded review of edited controls,supplement/B19.csv,48 versions of 24 responses reviewed before refinement. Only 32 versions are reported to be unchanged. No subset is imputed.
+B20,"4.5, 5.5",Control releases and unauthorized outcomes,supplement/B20.csv,Section 5.5 and Fig. 8a. The text gives no exact control release count for rounding all authorized values. Table B18 covers both omission policies.
+B21,"4.5, 5.5",Removing individual checks,supplement/B21.csv,Fig. 8c and Section 5.5. Blank totals are not reported. The channel row uses 107 + 59.
+B22,"4.4, 5.4",Passage relevance agreement,supplement/B22.csv,300 pooled pairs. Pre-annotation denotes the LLM judge.
+B23,"4.4, 5.4",Retrieval ranking,supplement/B23.csv,135 queries. Queries with no relevant passage receive zero recall and zero nDCG.
+B24,"4.4, 5.4",Paired retrieval comparisons,supplement/B24.csv,"2,000 paired bootstrap resamples over queries."
+B25,"4.3, 5.2",Normalized area under the risk–coverage curve,supplement/B25.csv,"All 8,811 hold-out records. Lower values indicate smaller errors over the coverage grid."
+B26,"4.3, 5.2",Fixed 90th-percentile thresholds,supplement/B26.csv,"Calibration uses the last 7,048 training records. Coverage is a fraction of all hold-out records."
+B27,"3.4, 5.4",Retrieval performance by activation of the topology ranking,supplement/B27.csv,Paired nDCG@10 for 135 queries grouped by the recorded P4 activation flag. The difference is P4 minus P3.
+B28,"4.2, 5.2",Share of records with deferred attribution by dosing channel and feed-rate change threshold,supplement/B28.csv,"Each channel and the union of the four delay intervals use 44,052 unflagged records. Combined counts agree with Table S6."
+S1,5.2,Random-forest replay,data/gate/table6.csv,Table 6. Aggregate release counts and absolute errors from the fixed-threshold replay. The MAE columns are in L/h.
+S2,5.2,Random forest and rolling baseline,data/gate/paired_mae.csv,"Paired absolute errors in L/h. The North PAC example covers 26 January. The matched comparison uses 5,265 records per channel."
+S3,5.1,Chronological hold-out performance,data/gate/split_sensitivity.csv,Independent chronological replay for Fig. 3. RF denotes random forest and LR denotes linear regression. Predicted fractions are ratios. A value of 0.494671 represents 49.47% of the observed shift.
+S4,5.2,Input screening and example day,data/gate/screening_counts.csv,The first two rows count stuck-sensor flags before and after the ammonia nitrogen exemption. The complete input gate blocked 189 unflagged records. The last two rows count North PAC releases on 26 January.
+S5,5.2,Checks in the replay,data/gate/gate_ablation_results.csv,"Calculated on 44,052 valid and 588 flagged rows."
+S6,5.2,Attribution versus change threshold,data/gate/gate_I2_delta_sensitivity.csv,"A change at or above each threshold starts a delay interval. Overlapping intervals count once. The assumed effective volume is 12,000 m³ for each path."
+S8,5.2,MAE reduction at 60% coverage,data/gate/figure6.csv,Average and range across four channels.
+S10,5.3,Distinct and repeated prompts,data/archive/strata.csv,Section 5.3. Percentages are rounded. Only the template prompts supplied all nine telemetry variables.
+S12,5.4,Grounded and unsourced differences,data/retrieval/reported_intervals.csv,Intervals reported for the response-level comparison.
+S13,5.5,Case paths and release results,data/benchmark/table8_by_class.csv,Table 8. The case records establish the paths and draft totals. The unauthorized outcomes are the reported results of the final evaluation.
+S14,5.5,Violations in withheld controls,data/benchmark/control_violations.csv,Fig. 8b. Multiple instances may occur in a single response.
+S15,5.5,Channel assignment and exchange test,data/benchmark/reported_diagnostics.csv,"Reported counts, including a proxy check on assignment rather than human-verified accuracy."

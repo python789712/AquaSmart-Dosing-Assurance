@@ -1,0 +1,8 @@
+Item,Setting
+Generator,deepseek-chat (deepseek-flash in the execution records)
+Decoding,"Temperature 0.1 and a maximum of 4,096 output tokens."
+Response records,"675 generated responses (135 queries across P0–P4) and 135 masked versions of P4, giving 810 records."
+Operating state,The same operating state at 12:00 on 15 January 2026 for every condition.
+Judge,"deepseek-v4-pro, P0 to P4 only for Table 7."
+Manual audit,54 historical audit items. The earlier post-processing condition is not the masked P5 in Table 7.
+Index,"11,609 items, comprising 11,556 passages from 57 documents and 53 evidence cards."

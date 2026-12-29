@@ -1,0 +1,4 @@
+Query group,Queries,RRF nDCG@10,RRF + topology nDCG@10,Difference
+Topology ranking active,59,0.4813,0.6801,0.1988
+Topology ranking inactive,76,0.5223,0.5223,0.0000
+All queries,135,0.5044,0.5913,0.0869

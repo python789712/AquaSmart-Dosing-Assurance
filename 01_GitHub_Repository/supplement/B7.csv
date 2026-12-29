@@ -1,0 +1,7 @@
+Configuration,Grounded,Unsourced,Fact coverage,Answerability accuracy,Usability
+P0 no retrieval,0.00,0.94,0.284,0.457,2.33
+P1 dense only,3.93,0.56,0.501,0.457,2.68
+P2 BM25 only,4.40,0.78,0.665,0.543,2.99
+P3 RRF,5.36,0.77,0.585,0.504,2.87
+P4 RRF + topology,5.53,0.91,0.691,0.589,3.01
+P5 RRF + topology + masking,5.53,0.02,,,
